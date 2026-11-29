@@ -132,14 +132,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "fp:vllm-v0.22.0-tp4-93a3d065|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-11-28T20:17:04.785295+00:00",
+      "last_ts": "2026-11-29T00:17:04.844588+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1795909545.9177594,
+      "next_due_epoch": 1795928232.7109942,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 2,
-      "ticks": 65
+      "stable_streak": 3,
+      "ticks": 66
     },
     "openrouter|amazon/nova-lite-v1|Amazon Bedrock via OpenRouter": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-11-28T23:17:04.771636+00:00"
+  "updated": "2026-11-29T00:17:04.844509+00:00"
 }
