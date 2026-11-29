@@ -366,7 +366,7 @@
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
       "last_ts": "2026-11-11T20:17:04.746524+00:00",
       "model": "meta-llama/llama-3.3-70b-instruct",
-      "next_due_epoch": 1795914136.310869,
+      "next_due_epoch": 1795984208.349143,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 11,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-11-29T00:17:04.844509+00:00"
+  "updated": "2026-11-29T01:17:04.587464+00:00"
 }
