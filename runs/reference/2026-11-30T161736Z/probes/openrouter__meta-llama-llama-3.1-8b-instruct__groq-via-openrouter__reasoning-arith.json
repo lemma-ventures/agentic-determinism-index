@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "Groq via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "groq"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "groq"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-11-30T16:17:57.960328+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 708
+  },
+  {
+   "ts": "2026-11-30T16:17:57.960571+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 trucks * 85 boxes/truck = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 boxes - 4165 boxes = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "afaf950a117414492ad736d935f4a096a932a2aa305f0856eb5227940a6e8db5",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 682
+  },
+  {
+   "ts": "2026-11-30T16:17:57.962280+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 trucks * 85 boxes/truck = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 boxes - 4165 boxes = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "afaf950a117414492ad736d935f4a096a932a2aa305f0856eb5227940a6e8db5",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 693
+  },
+  {
+   "ts": "2026-11-30T16:17:57.963404+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 729
+  },
+  {
+   "ts": "2026-11-30T16:17:57.969265+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 654
+  },
+  {
+   "ts": "2026-11-30T16:17:57.970250+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 683
+  },
+  {
+   "ts": "2026-11-30T16:17:57.971357+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 694
+  },
+  {
+   "ts": "2026-11-30T16:17:57.972263+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 trucks * 85 boxes/truck = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 boxes - 4165 boxes = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "afaf950a117414492ad736d935f4a096a932a2aa305f0856eb5227940a6e8db5",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 670
+  },
+  {
+   "ts": "2026-11-30T16:18:08.693210+00:00",
+   "mode": "serial",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 trucks * 85 boxes/truck = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 boxes - 4165 boxes = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "afaf950a117414492ad736d935f4a096a932a2aa305f0856eb5227940a6e8db5",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 498
+  },
+  {
+   "ts": "2026-11-30T16:18:19.191445+00:00",
+   "mode": "serial",
+   "text": "To find the total number of boxes, we need to add the boxes across all three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we need to divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to the nearest whole number to find the number of fully loaded trucks:\n\n49 trucks\n\nNow, we need to find the number of boxes that will be left over after loading 49 trucks. To do this, we multiply the number of trucks by the number of boxes each truck can carry:\n\n49 * 85 = 4165 boxes\n\nThen, we subtract the number of boxes loaded from the total number of boxes to find the number of boxes remaining:\n\n4247 - 4165 = 82 boxes\n\nANSWER: 49,82",
+   "sha256": "29389a9641126c5a3275bc4d9030fbed488eb91cb82bf659feca4afdbd6c0bdc",
+   "fingerprint": "fp_020e283281",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 559
+  }
+ ]
+}
