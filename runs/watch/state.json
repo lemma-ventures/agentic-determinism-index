@@ -223,7 +223,7 @@
       "last_stack_id": "fp:Cloudflare|mv:meta-llama/llama-3.1-8b-instruct",
       "last_ts": "2026-11-15T20:17:21.344902+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1796022785.7542973,
+      "next_due_epoch": 1796589005.7300732,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 5,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-11-30T06:17:04.656442+00:00"
+  "updated": "2026-11-30T07:17:04.791960+00:00"
 }
