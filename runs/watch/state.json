@@ -122,7 +122,7 @@
     "openai_compatible|openai/gpt-oss-120b|Nebius direct (gpt-oss-120b, vLLM fingerprint)": {
       "byte_exact": false,
       "drifts": 21,
-      "interval_s": 61509.375,
+      "interval_s": 92264.0625,
       "label": "Nebius direct (gpt-oss-120b, vLLM fingerprint)",
       "last_fingerprint": "vllm-v0.22.0-tp4-93a3d065",
       "last_mode_share": 0.2,
@@ -132,14 +132,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "fp:vllm-v0.22.0-tp4-93a3d065|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-11-30T19:17:21.426683+00:00",
+      "last_ts": "2026-12-01T13:17:51.173153+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1796127961.130641,
+      "next_due_epoch": 1796232673.31389,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 9,
-      "ticks": 72
+      "stable_streak": 10,
+      "ticks": 73
     },
     "openrouter|amazon/nova-lite-v1|Amazon Bedrock via OpenRouter": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-01T12:17:31.247573+00:00"
+  "updated": "2026-12-01T13:17:51.173078+00:00"
 }
