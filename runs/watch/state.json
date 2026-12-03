@@ -359,8 +359,8 @@
       "last_fingerprint": "fastcoe",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.3-70b-instruct",
-      "last_score_attempt_epoch": 1796249923.43246,
-      "last_score_attempt_stamp": "2026-12-02T221721Z",
+      "last_score_attempt_epoch": 1796339907.1539876,
+      "last_score_attempt_stamp": "2026-12-03T231705Z",
       "last_score_epoch": 1794899957.0616074,
       "last_score_stamp": "2026-11-17T071731Z",
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
@@ -369,7 +369,7 @@
       "next_due_epoch": 1796341474.3538508,
       "non_exact_streak": 0,
       "provider": "openrouter",
-      "score_failures": 15,
+      "score_failures": 16,
       "stable_streak": 18,
       "ticks": 18
     },
@@ -457,7 +457,7 @@
     "openrouter|openai/gpt-oss-120b|Cerebras via OpenRouter (wafer-scale, single SKU)": {
       "byte_exact": false,
       "drifts": 6,
-      "interval_s": 14400,
+      "interval_s": 18225.0,
       "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
       "last_fingerprint": "fp_69444425b891cf0edf59",
       "last_mode_share": 0.6,
@@ -467,14 +467,14 @@
       "last_score_epoch": 1794450024.2696345,
       "last_score_stamp": "2026-11-12T021704Z",
       "last_stack_id": "fp:fp_69444425b891cf0edf59|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-03T19:17:06.697240+00:00",
+      "last_ts": "2026-12-03T23:17:04.790912+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1796339743.2309976,
+      "next_due_epoch": 1796360022.6037025,
       "non_exact_streak": 2,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 5,
-      "ticks": 79
+      "stable_streak": 6,
+      "ticks": 80
     },
     "openrouter|openai/gpt-oss-120b|Crusoe via OpenRouter (gpt-oss-120b, ZDR)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-03T22:17:04.784914+00:00"
+  "updated": "2026-12-03T23:18:27.154008+00:00"
 }
