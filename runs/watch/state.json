@@ -489,14 +489,14 @@
       "last_score_epoch": 1795717294.8185449,
       "last_score_stamp": "2026-11-26T181704Z",
       "last_stack_id": "fp:Crusoe|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-11-27T10:17:04.687953+00:00",
+      "last_ts": "2026-12-04T17:17:04.870050+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1796404144.5131574,
+      "next_due_epoch": 1797069686.4777856,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 15,
-      "ticks": 64
+      "stable_streak": 16,
+      "ticks": 65
     },
     "openrouter|openai/gpt-oss-120b|Phala TEE via OpenRouter": {
       "drifts": 0,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-04T16:17:05.431981+00:00"
+  "updated": "2026-12-04T17:17:04.869962+00:00"
 }
