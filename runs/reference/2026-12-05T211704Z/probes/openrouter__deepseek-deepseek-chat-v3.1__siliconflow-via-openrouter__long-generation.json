@@ -1,0 +1,112 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "deepseek/deepseek-chat-v3.1",
+  "label": "SiliconFlow via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "siliconflow"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "long-generation",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a detailed technical explanation, around 600 words, of how a hash table handles collisions, covering separate chaining, open addressing, and resizing."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 1600
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 1600,
+   "messages": [
+    {
+     "content": "Write a detailed technical explanation, around 600 words, of how a hash table handles collisions, covering separate chaining, open addressing, and resizing.",
+     "role": "user"
+    }
+   ],
+   "model": "deepseek/deepseek-chat-v3.1",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "siliconflow"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-05T21:20:52.097498+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 209
+  },
+  {
+   "ts": "2026-12-05T21:20:52.097771+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 228
+  },
+  {
+   "ts": "2026-12-05T21:20:52.099260+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 217
+  },
+  {
+   "ts": "2026-12-05T21:20:52.100380+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 226
+  },
+  {
+   "ts": "2026-12-05T21:20:52.106271+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 242
+  },
+  {
+   "ts": "2026-12-05T21:20:52.107281+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 246
+  },
+  {
+   "ts": "2026-12-05T21:20:52.109259+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 218
+  },
+  {
+   "ts": "2026-12-05T21:20:52.109583+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 209
+  },
+  {
+   "ts": "2026-12-05T21:21:02.354231+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 75
+  },
+  {
+   "ts": "2026-12-05T21:21:12.429728+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-chat-v3.1. Every candidate endpoint was removed during routing: Filter by Guardrails removed siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed deepinfra/fp4, coreweave/fp8.\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":3},{\"step\":\"Filter by Guardrails\",\"endpoint_count\":2,\"reason\":\"ZDR violation (account settings)\"},{\"step\":\"Filter by Fallback\",\"endpoint_count\":0}],\"",
+   "latency_ms": 70
+  }
+ ]
+}
