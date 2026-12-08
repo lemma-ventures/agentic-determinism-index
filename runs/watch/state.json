@@ -46,7 +46,7 @@
       "last_stack_id": "mv:meta/llama-3.2-11b-vision-instruct",
       "last_ts": "2026-10-26T15:17:04.845985+00:00",
       "model": "meta/llama-3.2-11b-vision-instruct",
-      "next_due_epoch": 1796747726.2454991,
+      "next_due_epoch": 1797246858.4526584,
       "non_exact_streak": 3,
       "provider": "nvidia_nim",
       "score_failures": 13,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-08T16:17:04.759562+00:00"
+  "updated": "2026-12-08T17:17:04.857518+00:00"
 }
