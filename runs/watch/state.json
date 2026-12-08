@@ -66,14 +66,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "mv:Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "last_ts": "2026-12-02T18:17:51.777693+00:00",
+      "last_ts": "2026-12-08T11:17:04.727126+00:00",
       "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "next_due_epoch": 1796725661.636882,
+      "next_due_epoch": 1797234932.0768237,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 21,
-      "ticks": 21
+      "stable_streak": 22,
+      "ticks": 22
     },
     "openai_compatible|deepseek-ai/DeepSeek-V4-Flash-0731|Nebius direct (DeepSeek V4 Flash, reasoning)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-08T10:17:05.067663+00:00"
+  "updated": "2026-12-08T11:17:04.727047+00:00"
 }
