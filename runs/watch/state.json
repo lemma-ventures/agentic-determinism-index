@@ -421,14 +421,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "fp:fp_486a957a0b|mv:openai/gpt-4o-mini",
-      "last_ts": "2026-12-11T16:17:01.362797+00:00",
+      "last_ts": "2026-12-11T20:17:01.339610+00:00",
       "model": "openai/gpt-4o-mini",
-      "next_due_epoch": 1797018547.7131948,
+      "next_due_epoch": 1797034414.2555587,
       "non_exact_streak": 4,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 0,
-      "ticks": 82
+      "stable_streak": 1,
+      "ticks": 83
     },
     "openrouter|openai/gpt-4o-mini|OpenAI via OpenRouter": {
       "interval_s": 3600,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-11T19:17:36.444956+00:00"
+  "updated": "2026-12-11T20:17:01.339567+00:00"
 }
