@@ -410,25 +410,25 @@
     },
     "openrouter|openai/gpt-4o-mini|Azure via OpenRouter": {
       "byte_exact": false,
-      "drifts": 7,
+      "drifts": 8,
       "interval_s": 14400,
       "label": "Azure via OpenRouter",
-      "last_fingerprint": "fp_486a957a0b",
+      "last_fingerprint": "fp_12d3b0b987",
       "last_mode_share": 0.4,
       "last_model_version": "openai/gpt-4o-mini",
       "last_score_attempt_epoch": 1795607012.624918,
       "last_score_attempt_stamp": "2026-11-25T111721Z",
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
-      "last_stack_id": "fp:fp_486a957a0b|mv:openai/gpt-4o-mini",
-      "last_ts": "2026-12-11T06:17:38.480224+00:00",
+      "last_stack_id": "fp:fp_12d3b0b987|mv:openai/gpt-4o-mini",
+      "last_ts": "2026-12-11T11:17:01.349439+00:00",
       "model": "openai/gpt-4o-mini",
-      "next_due_epoch": 1796985729.9480133,
+      "next_due_epoch": 1797002284.6994126,
       "non_exact_streak": 4,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 2,
-      "ticks": 80
+      "stable_streak": 0,
+      "ticks": 81
     },
     "openrouter|openai/gpt-4o-mini|OpenAI via OpenRouter": {
       "interval_s": 3600,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-11T10:17:01.345953+00:00"
+  "updated": "2026-12-11T11:17:01.349396+00:00"
 }
