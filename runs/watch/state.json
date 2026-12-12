@@ -285,14 +285,14 @@
       "last_score_epoch": 1796056127.825332,
       "last_score_stamp": "2026-11-30T161736Z",
       "last_stack_id": "fp:fp_020e283281|mv:meta-llama/llama-3.1-8b-instruct",
-      "last_ts": "2026-12-06T05:17:04.640509+00:00",
+      "last_ts": "2026-12-12T11:17:31.362954+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1797073208.2890952,
+      "next_due_epoch": 1797660288.5906422,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 16,
-      "ticks": 382
+      "stable_streak": 17,
+      "ticks": 383
     },
     "openrouter|meta-llama/llama-3.1-8b-instruct|Novita via OpenRouter": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-12T10:17:38.755563+00:00"
+  "updated": "2026-12-12T11:17:31.362904+00:00"
 }
