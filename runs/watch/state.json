@@ -90,7 +90,7 @@
       "last_stack_id": "mv:deepseek-ai/DeepSeek-V4-Flash-0731",
       "last_ts": "2026-11-07T15:17:05.048019+00:00",
       "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "next_due_epoch": 1797056059.3130271,
+      "next_due_epoch": 1797504571.7656288,
       "non_exact_streak": 3,
       "provider": "openai_compatible",
       "score_failures": 17,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-12T05:17:01.233818+00:00"
+  "updated": "2026-12-12T06:17:05.068527+00:00"
 }
