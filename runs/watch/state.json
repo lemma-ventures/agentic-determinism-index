@@ -457,7 +457,7 @@
     "openrouter|openai/gpt-oss-120b|Cerebras via OpenRouter (wafer-scale, single SKU)": {
       "byte_exact": true,
       "drifts": 7,
-      "interval_s": 41006.25,
+      "interval_s": 61509.375,
       "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
       "last_fingerprint": "fp_877ce865db808499c1c4",
       "last_mode_share": 1.0,
@@ -467,14 +467,14 @@
       "last_score_epoch": 1797226122.4568803,
       "last_score_stamp": "2026-12-14T051738Z",
       "last_stack_id": "fp:fp_877ce865db808499c1c4|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-14T09:17:39.653111+00:00",
+      "last_ts": "2026-12-14T22:17:06.494107+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1797285637.2169962,
+      "next_due_epoch": 1797353256.5419593,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 8,
-      "ticks": 96
+      "stable_streak": 9,
+      "ticks": 97
     },
     "openrouter|openai/gpt-oss-120b|Crusoe via OpenRouter (gpt-oss-120b, ZDR)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-14T21:17:38.693072+00:00"
+  "updated": "2026-12-14T22:17:06.494019+00:00"
 }
