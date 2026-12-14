@@ -1,0 +1,112 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "label": "Phala via OpenRouter (TEE, attested stack)",
+  "provider_prefs": {
+   "order": [
+    "phala"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "phala"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-14T05:27:18.413829+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 273
+  },
+  {
+   "ts": "2026-12-14T05:27:18.414096+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 321
+  },
+  {
+   "ts": "2026-12-14T05:27:18.415274+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 311
+  },
+  {
+   "ts": "2026-12-14T05:27:18.416401+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 301
+  },
+  {
+   "ts": "2026-12-14T05:27:18.422300+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 507
+  },
+  {
+   "ts": "2026-12-14T05:27:18.423274+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 311
+  },
+  {
+   "ts": "2026-12-14T05:27:18.425284+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 309
+  },
+  {
+   "ts": "2026-12-14T05:27:18.425611+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 298
+  },
+  {
+   "ts": "2026-12-14T05:27:28.930221+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 65
+  },
+  {
+   "ts": "2026-12-14T05:27:38.995867+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"message\":\"No endpoints found for openai/gpt-oss-120b. Every candidate endpoint was removed during routing: Filter by Guardrails removed akashml/fp4, siliconflow/fp8 (ZDR violation (account settings)); Filter by Fallback removed near-ai/fp4, coreweave/fp4, deepinfra/bf16, crusoe/bf16, digitalocean, google-vertex/global, baseten/fp4/us, baseten/fp4, parasail/fp4, primeintellect/fp4, sambanova, nebius/fp4, amazon-bedrock, together, parasail/fast, amazon-bedrock/eu-west-1, groq, cerebras/",
+   "latency_ms": 67
+  }
+ ]
+}
