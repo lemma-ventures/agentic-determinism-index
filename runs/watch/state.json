@@ -223,7 +223,7 @@
       "last_stack_id": "fp:Cloudflare|mv:meta-llama/llama-3.1-8b-instruct",
       "last_ts": "2026-11-15T20:17:21.344902+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1797237636.394287,
+      "next_due_epoch": 1797867021.782066,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 19,
@@ -359,8 +359,8 @@
       "last_fingerprint": "fastcoe",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.3-70b-instruct",
-      "last_score_attempt_epoch": 1797149903.4230428,
-      "last_score_attempt_stamp": "2026-12-13T081701Z",
+      "last_score_attempt_epoch": 1797239942.3000295,
+      "last_score_attempt_stamp": "2026-12-14T091740Z",
       "last_score_epoch": 1794899957.0616074,
       "last_score_stamp": "2026-11-17T071731Z",
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
@@ -369,7 +369,7 @@
       "next_due_epoch": 1797317601.9408507,
       "non_exact_streak": 0,
       "provider": "openrouter",
-      "score_failures": 25,
+      "score_failures": 26,
       "stable_streak": 18,
       "ticks": 18
     },
@@ -457,7 +457,7 @@
     "openrouter|openai/gpt-oss-120b|Cerebras via OpenRouter (wafer-scale, single SKU)": {
       "byte_exact": true,
       "drifts": 7,
-      "interval_s": 27337.5,
+      "interval_s": 41006.25,
       "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
       "last_fingerprint": "fp_877ce865db808499c1c4",
       "last_mode_share": 1.0,
@@ -467,14 +467,14 @@
       "last_score_epoch": 1797226122.4568803,
       "last_score_stamp": "2026-12-14T051738Z",
       "last_stack_id": "fp:fp_877ce865db808499c1c4|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-14T02:17:21.301919+00:00",
+      "last_ts": "2026-12-14T09:17:39.653111+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1797239440.3192527,
+      "next_due_epoch": 1797285637.2169962,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 7,
-      "ticks": 95
+      "stable_streak": 8,
+      "ticks": 96
     },
     "openrouter|openai/gpt-oss-120b|Crusoe via OpenRouter (gpt-oss-120b, ZDR)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-14T08:17:16.592547+00:00"
+  "updated": "2026-12-14T09:19:02.300048+00:00"
 }
