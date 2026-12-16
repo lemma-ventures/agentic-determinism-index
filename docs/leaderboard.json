@@ -1,9 +1,9 @@
 {
  "feed_version": 1,
- "generated_at": "2026-12-15T06:28:10.625975Z",
- "latest_score_as_of": "2026-12-15T061702Z",
+ "generated_at": "2026-12-16T07:28:05.990015Z",
+ "latest_score_as_of": "2026-12-16T071701Z",
  "methodology": "METHODOLOGY.md v0.2 - green = same bytes for the same request over >= 3 consecutive runs spanning >= 72 h; not a certification",
- "n_runs": 79,
+ "n_runs": 80,
  "parked": [
   {
    "display": "EigenAI (EigenCloud, bit-exact claim)",
@@ -78,7 +78,7 @@
    "reason": "OpenRouter serves this free model only to listed agentic apps (HTTP 403 for any other caller), and its endpoint is not zero-data-retention. Never scored."
   }
  ],
- "run_stamp": "2026-12-15T061702Z",
+ "run_stamp": "2026-12-16T071701Z",
  "tuples": [
   {
    "base_url": null,
@@ -188,11 +188,11 @@
     ]
    },
    "rank": 4,
-   "replay_checks": 196,
-   "replay_rate": 0.2398,
-   "runs_seen": 50,
-   "score": 69.59,
-   "score_as_of": "2026-12-15T061702Z",
+   "replay_checks": 200,
+   "replay_rate": 0.24,
+   "runs_seen": 51,
+   "score": 69.6,
+   "score_as_of": "2026-12-16T071701Z",
    "status": "active",
    "streak": 0
   },
