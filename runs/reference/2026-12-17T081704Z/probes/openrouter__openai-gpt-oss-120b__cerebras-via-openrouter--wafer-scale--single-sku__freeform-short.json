@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+  "provider_prefs": {
+   "order": [
+    "cerebras"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "cerebras"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-17T08:25:17.636659+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 460
+  },
+  {
+   "ts": "2026-12-17T08:25:17.636938+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so each arithmetic operation rounds the exact real result to the nearest representable value. When you add three numbers, the intermediate rounding can differ depending on whether you compute \\((a+b)+c\\) or \\(a+(b+c)\\), because the first sum may lose bits that the second sum would retain. Consequently the final rounded results can be unequal, showing that floating\u2011point addition is not associative.",
+   "sha256": "4c7957cd2a8e6f748e0ac10ad4b0b80a0ee53d2c0d562691837e1d0c535e342e",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 460
+  },
+  {
+   "ts": "2026-12-17T08:25:17.638310+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 459
+  },
+  {
+   "ts": "2026-12-17T08:25:17.639437+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 461
+  },
+  {
+   "ts": "2026-12-17T08:25:17.645307+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 433
+  },
+  {
+   "ts": "2026-12-17T08:25:17.646274+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 443
+  },
+  {
+   "ts": "2026-12-17T08:25:17.648274+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 433
+  },
+  {
+   "ts": "2026-12-17T08:25:17.650320+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition first computes the exact sum of two numbers and then rounds the result to the nearest representable value, introducing a small error. When three numbers are added, the rounding error incurred after the first addition can be different from the error incurred after the second addition, so the intermediate rounded value influences the final result. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce distinct floating\u2011point numbers, showing that addition is not associative in floating\u2011point arithmetic.",
+   "sha256": "e188cf6c84c3d6552af203e0f898c1190a320ca2b86f1f6e0e5a69736d1d772b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 457
+  },
+  {
+   "ts": "2026-12-17T08:25:28.107892+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point numbers have a limited mantissa, so each arithmetic operation rounds the exact real result to the nearest representable value. When you add three numbers, the intermediate rounding can differ depending on whether you compute \\((a+b)+c\\) or \\(a+(b+c)\\), because the first sum may lose bits that the second sum would retain. Consequently the final rounded results can be unequal, showing that floating\u2011point addition is not associative.",
+   "sha256": "4c7957cd2a8e6f748e0ac10ad4b0b80a0ee53d2c0d562691837e1d0c535e342e",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 261
+  },
+  {
+   "ts": "2026-12-17T08:25:38.369429+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point numbers have a limited mantissa, so each arithmetic operation rounds the exact real result to the nearest representable value. When you add three numbers, the intermediate rounding can differ depending on whether you compute \\((a+b)+c\\) or \\(a+(b+c)\\), because the first sum may lose bits that the second sum would retain. Consequently the final rounded results can be unequal, showing that floating\u2011point addition is not associative.",
+   "sha256": "4c7957cd2a8e6f748e0ac10ad4b0b80a0ee53d2c0d562691837e1d0c535e342e",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 286
+  }
+ ]
+}
