@@ -1,9 +1,9 @@
 {
  "feed_version": 1,
- "generated_at": "2026-12-17T08:28:08.863647Z",
- "latest_score_as_of": "2026-12-17T081704Z",
+ "generated_at": "2026-12-18T09:28:10.317456Z",
+ "latest_score_as_of": "2026-12-18T091704Z",
  "methodology": "METHODOLOGY.md v0.2 - green = same bytes for the same request over >= 3 consecutive runs spanning >= 72 h; not a certification",
- "n_runs": 81,
+ "n_runs": 82,
  "parked": [
   {
    "display": "EigenAI (EigenCloud, bit-exact claim)",
@@ -78,7 +78,7 @@
    "reason": "OpenRouter serves this free model only to listed agentic apps (HTTP 403 for any other caller), and its endpoint is not zero-data-retention. Never scored."
   }
  ],
- "run_stamp": "2026-12-17T081704Z",
+ "run_stamp": "2026-12-18T091704Z",
  "tuples": [
   {
    "base_url": null,
@@ -169,6 +169,35 @@
   },
   {
    "base_url": null,
+   "deterministic_runs": 1,
+   "display": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+   "exact_match_rate": 1.0,
+   "green": false,
+   "held_hours": 0.0,
+   "held_since": "",
+   "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+   "mean_mode_share": 1.0,
+   "medal": "",
+   "model": "openai/gpt-oss-120b",
+   "parked_reason": "",
+   "provider": "openrouter",
+   "provider_prefs": {
+    "allow_fallbacks": false,
+    "order": [
+     "cerebras"
+    ]
+   },
+   "rank": 4,
+   "replay_checks": 208,
+   "replay_rate": 0.2404,
+   "runs_seen": 53,
+   "score": 69.62,
+   "score_as_of": "2026-12-18T091704Z",
+   "status": "active",
+   "streak": 0
+  },
+  {
+   "base_url": null,
    "deterministic_runs": 0,
    "display": "DeepInfra via OpenRouter",
    "exact_match_rate": 0.5,
@@ -187,7 +216,7 @@
      "deepinfra"
     ]
    },
-   "rank": 4,
+   "rank": 5,
    "replay_checks": 26,
    "replay_rate": 0.6154,
    "runs_seen": 9,
@@ -216,7 +245,7 @@
      "cloudflare"
     ]
    },
-   "rank": 5,
+   "rank": 6,
    "replay_checks": 8,
    "replay_rate": 0.75,
    "runs_seen": 3,
@@ -240,41 +269,12 @@
    "parked_reason": "",
    "provider": "nvidia_nim",
    "provider_prefs": null,
-   "rank": 6,
+   "rank": 7,
    "replay_checks": 14,
    "replay_rate": 0.4286,
    "runs_seen": 6,
    "score": 49.03,
    "score_as_of": "2026-10-26T101705Z",
-   "status": "active",
-   "streak": 0
-  },
-  {
-   "base_url": null,
-   "deterministic_runs": 1,
-   "display": "Cerebras via OpenRouter (wafer-scale, single SKU)",
-   "exact_match_rate": 0.25,
-   "green": false,
-   "held_hours": 0.0,
-   "held_since": "",
-   "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
-   "mean_mode_share": 0.775,
-   "medal": "",
-   "model": "openai/gpt-oss-120b",
-   "parked_reason": "",
-   "provider": "openrouter",
-   "provider_prefs": {
-    "allow_fallbacks": false,
-    "order": [
-     "cerebras"
-    ]
-   },
-   "rank": 7,
-   "replay_checks": 204,
-   "replay_rate": 0.2402,
-   "runs_seen": 52,
-   "score": 45.61,
-   "score_as_of": "2026-12-17T081704Z",
    "status": "active",
    "streak": 0
   },

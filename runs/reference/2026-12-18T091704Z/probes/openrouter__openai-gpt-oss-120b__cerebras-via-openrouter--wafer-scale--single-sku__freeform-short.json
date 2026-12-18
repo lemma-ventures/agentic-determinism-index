@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+  "provider_prefs": {
+   "order": [
+    "cerebras"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "cerebras"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-18T09:25:19.334582+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 487
+  },
+  {
+   "ts": "2026-12-18T09:25:19.334869+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 503
+  },
+  {
+   "ts": "2026-12-18T09:25:19.336289+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 501
+  },
+  {
+   "ts": "2026-12-18T09:25:19.337420+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 496
+  },
+  {
+   "ts": "2026-12-18T09:25:19.343288+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 542
+  },
+  {
+   "ts": "2026-12-18T09:25:19.344266+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 484
+  },
+  {
+   "ts": "2026-12-18T09:25:19.346273+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 514
+  },
+  {
+   "ts": "2026-12-18T09:25:19.346578+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 513
+  },
+  {
+   "ts": "2026-12-18T09:25:29.887337+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 334
+  },
+  {
+   "ts": "2026-12-18T09:25:40.221499+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point numbers have a limited mantissa, so after each arithmetic operation the exact real result is rounded to the nearest representable value. Because the rounding is applied after every addition, the intermediate sum in \\((a+b)+c\\) can be rounded to a different value than the intermediate sum in \\(a+(b+c)\\), leading to distinct final results. Consequently, the finite precision and rounding errors of floating\u2011point arithmetic break the mathematical associativity property of addition.",
+   "sha256": "284e94646227ce3fa05c293f797d0016612ba14344521c1ef39c7db2e6edb47b",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 315
+  }
+ ]
+}
