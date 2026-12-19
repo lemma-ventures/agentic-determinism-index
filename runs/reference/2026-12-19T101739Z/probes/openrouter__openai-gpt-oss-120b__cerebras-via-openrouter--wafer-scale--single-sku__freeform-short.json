@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+  "provider_prefs": {
+   "order": [
+    "cerebras"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "cerebras"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-19T10:25:54.163475+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 487
+  },
+  {
+   "ts": "2026-12-19T10:25:54.163772+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 597
+  },
+  {
+   "ts": "2026-12-19T10:25:54.165294+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 509
+  },
+  {
+   "ts": "2026-12-19T10:25:54.166408+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 486
+  },
+  {
+   "ts": "2026-12-19T10:25:54.172295+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 502
+  },
+  {
+   "ts": "2026-12-19T10:25:54.173262+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 608
+  },
+  {
+   "ts": "2026-12-19T10:25:54.174372+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 488
+  },
+  {
+   "ts": "2026-12-19T10:25:54.177287+00:00",
+   "mode": "burst",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 617
+  },
+  {
+   "ts": "2026-12-19T10:26:04.794897+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 388
+  },
+  {
+   "ts": "2026-12-19T10:26:15.182853+00:00",
+   "mode": "serial",
+   "text": "Floating\u2011point addition computes the exact real sum and then rounds the result to the nearest representable value. Since each rounding introduces a small error, the total error depends on the order in which the operations are performed. Consequently, \\((a+b)+c\\) and \\(a+(b+c)\\) can produce different rounded results, so addition is not associative.",
+   "sha256": "c504207112820934d1257c0f47367138c2e1000408c3b2743c4317e01c282e2f",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 302
+  }
+ ]
+}
