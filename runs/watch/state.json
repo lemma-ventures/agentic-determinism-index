@@ -110,14 +110,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "mv:google/gemma-3-27b-it",
-      "last_ts": "2026-12-14T03:17:39.696338+00:00",
+      "last_ts": "2026-12-20T19:17:21.328258+00:00",
       "model": "google/gemma-3-27b-it",
-      "next_due_epoch": 1797792619.2854958,
+      "next_due_epoch": 1798391339.7544026,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 22,
-      "ticks": 22
+      "stable_streak": 23,
+      "ticks": 23
     },
     "openai_compatible|openai/gpt-oss-120b|Nebius direct (gpt-oss-120b, vLLM fingerprint)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-20T18:17:21.315436+00:00"
+  "updated": "2026-12-20T19:17:21.328156+00:00"
 }
