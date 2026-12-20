@@ -308,7 +308,7 @@
       "last_stack_id": "fp:Novita|mv:meta-llama/llama-3.1-8b-instruct",
       "last_ts": "2026-10-28T17:17:04.723723+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1797785610.342026,
+      "next_due_epoch": 1798473074.7229493,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 25,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-20T16:17:31.110803+00:00"
+  "updated": "2026-12-20T17:17:38.688087+00:00"
 }
