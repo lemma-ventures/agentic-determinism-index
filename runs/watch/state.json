@@ -467,14 +467,14 @@
       "last_score_epoch": 1797766102.5925164,
       "last_score_stamp": "2026-12-20T111719Z",
       "last_stack_id": "fp:fp_877ce865db808499c1c4|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-19T20:17:39.242713+00:00",
+      "last_ts": "2026-12-20T23:17:01.408733+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1797806909.1520066,
+      "next_due_epoch": 1797882830.7481153,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 13,
-      "ticks": 101
+      "stable_streak": 14,
+      "ticks": 102
     },
     "openrouter|openai/gpt-oss-120b|Crusoe via OpenRouter (gpt-oss-120b, ZDR)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-20T22:17:06.301117+00:00"
+  "updated": "2026-12-20T23:17:01.408642+00:00"
 }
