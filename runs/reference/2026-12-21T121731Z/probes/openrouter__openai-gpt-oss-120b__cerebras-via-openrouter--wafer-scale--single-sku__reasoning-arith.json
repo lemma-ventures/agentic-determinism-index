@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "openai/gpt-oss-120b",
+  "label": "Cerebras via OpenRouter (wafer-scale, single SKU)",
+  "provider_prefs": {
+   "order": [
+    "cerebras"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "cerebras"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-21T12:26:07.055716+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 630
+  },
+  {
+   "ts": "2026-12-21T12:26:07.055985+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 634
+  },
+  {
+   "ts": "2026-12-21T12:26:07.057285+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 647
+  },
+  {
+   "ts": "2026-12-21T12:26:07.058402+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 601
+  },
+  {
+   "ts": "2026-12-21T12:26:07.064288+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 618
+  },
+  {
+   "ts": "2026-12-21T12:26:07.065262+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 586
+  },
+  {
+   "ts": "2026-12-21T12:26:07.067265+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 577
+  },
+  {
+   "ts": "2026-12-21T12:26:07.069280+00:00",
+   "mode": "burst",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 626
+  },
+  {
+   "ts": "2026-12-21T12:26:17.705445+00:00",
+   "mode": "serial",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 464
+  },
+  {
+   "ts": "2026-12-21T12:26:28.169945+00:00",
+   "mode": "serial",
+   "text": "**Step\u2011by\u2011step reasoning**\n\n1. **Add the boxes on all three floors**  \n   \\[\n   1284 + 907 + 2156 = 2191 + 2156 = 4347 \\text{ boxes total}\n   \\]\n\n2. **Determine how many full trucks can be loaded**  \n   Each truck holds 85 boxes.  \n   Divide the total number of boxes by the capacity per truck:  \n   \\[\n   \\frac{4347}{85} \\approx 51.14\n   \\]  \n   Since only whole trucks can be fully loaded, we take the integer part: **51 trucks**.\n\n3. **Calculate how many boxes those 51 trucks will carry**  \n   \\[\n   51 \\times 85 = 4335 \\text{ boxes}\n   \\]\n\n4. **Find the number of boxes left unshipped**  \n   \\[\n   4347 - 4335 = 12 \\text{ boxes}\n   \\]\n\nThus, 51 trucks can be completely filled, and 12 boxes remain.\n\n**ANSWER: 51,12**",
+   "sha256": "66e031bf4d7b193815966db80470c83864ccba660f2c1578808b2e61bb0b88f3",
+   "fingerprint": "fp_877ce865db808499c1c4",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 391
+  }
+ ]
+}

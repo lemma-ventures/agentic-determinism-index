@@ -1,0 +1,101 @@
+{
+ "target": {
+  "provider": "openai_compatible",
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "base_url": "https://api.tokenfactory.nebius.com/v1",
+  "label": "Nebius direct (DeepSeek V4 Flash, reasoning)"
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://api.tokenfactory.nebius.com/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-21T12:24:21.529714+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 446
+  },
+  {
+   "ts": "2026-12-21T12:24:21.530008+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 457
+  },
+  {
+   "ts": "2026-12-21T12:24:21.531275+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 452
+  },
+  {
+   "ts": "2026-12-21T12:24:21.533275+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 444
+  },
+  {
+   "ts": "2026-12-21T12:24:21.538288+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 449
+  },
+  {
+   "ts": "2026-12-21T12:24:21.540447+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 438
+  },
+  {
+   "ts": "2026-12-21T12:24:21.541264+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 435
+  },
+  {
+   "ts": "2026-12-21T12:24:21.545283+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 442
+  },
+  {
+   "ts": "2026-12-21T12:24:31.988280+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 277
+  },
+  {
+   "ts": "2026-12-21T12:24:42.265982+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `deepseek-ai/DeepSeek-V4-Flash-0731` does not exist.\"}",
+   "latency_ms": 280
+  }
+ ]
+}
