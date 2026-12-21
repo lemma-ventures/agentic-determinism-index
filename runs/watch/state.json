@@ -66,14 +66,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "mv:Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "last_ts": "2026-12-14T08:17:16.592625+00:00",
+      "last_ts": "2026-12-21T23:17:31.226324+00:00",
       "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "next_due_epoch": 1797892851.6025276,
+      "next_due_epoch": 1798439289.9397817,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 23,
-      "ticks": 23
+      "stable_streak": 24,
+      "ticks": 24
     },
     "openai_compatible|deepseek-ai/DeepSeek-V4-Flash-0731|Nebius direct (DeepSeek V4 Flash, reasoning)": {
       "byte_exact": false,
@@ -265,7 +265,7 @@
       "last_stack_id": "fp:DeepInfra|mv:meta-llama/llama-3.1-8b-instruct",
       "last_ts": "2026-12-14T11:17:38.604364+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1797892591.111465,
+      "next_due_epoch": 1798531269.3742108,
       "non_exact_streak": 4,
       "provider": "openrouter",
       "score_failures": 0,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-21T22:17:31.186002+00:00"
+  "updated": "2026-12-21T23:17:31.073188+00:00"
 }
