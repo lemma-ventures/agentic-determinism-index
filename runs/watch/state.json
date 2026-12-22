@@ -132,14 +132,14 @@
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
       "last_stack_id": "fp:vllm-v0.22.0-tp4-ca9bdc48|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-22T12:17:21.455706+00:00",
+      "last_ts": "2026-12-22T17:17:21.281439+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1797956436.45084,
+      "next_due_epoch": 1797971862.5110574,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 2,
-      "ticks": 81
+      "stable_streak": 3,
+      "ticks": 82
     },
     "openrouter|amazon/nova-lite-v1|Amazon Bedrock via OpenRouter": {
       "byte_exact": false,
@@ -359,8 +359,8 @@
       "last_fingerprint": "fastcoe",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.3-70b-instruct",
-      "last_score_attempt_epoch": 1797869927.2247343,
-      "last_score_attempt_stamp": "2026-12-21T161721Z",
+      "last_score_attempt_epoch": 1797959924.8700814,
+      "last_score_attempt_stamp": "2026-12-22T171721Z",
       "last_score_epoch": 1794899957.0616074,
       "last_score_stamp": "2026-11-17T071731Z",
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
@@ -369,7 +369,7 @@
       "next_due_epoch": 1798033319.2958605,
       "non_exact_streak": 0,
       "provider": "openrouter",
-      "score_failures": 33,
+      "score_failures": 34,
       "stable_streak": 18,
       "ticks": 18
     },
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-22T16:17:07.228353+00:00"
+  "updated": "2026-12-22T17:18:44.870106+00:00"
 }
