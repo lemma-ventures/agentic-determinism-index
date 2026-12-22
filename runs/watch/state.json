@@ -202,7 +202,7 @@
       "last_stack_id": "fp:SiliconFlow|mv:deepseek/deepseek-chat-v3.1",
       "last_ts": "2026-11-16T08:17:04.831772+00:00",
       "model": "deepseek/deepseek-chat-v3.1",
-      "next_due_epoch": 1797915137.3555758,
+      "next_due_epoch": 1798455606.0099823,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 26,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-22T04:17:38.719778+00:00"
+  "updated": "2026-12-22T05:17:21.277986+00:00"
 }
