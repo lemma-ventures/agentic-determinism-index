@@ -469,7 +469,7 @@
       "last_stack_id": "fp:fp_877ce865db808499c1c4|mv:openai/gpt-oss-120b",
       "last_ts": "2026-12-20T23:17:01.408733+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1798240292.4649742,
+      "next_due_epoch": 1798337301.1170468,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 4,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-25T22:17:21.322930+00:00"
+  "updated": "2026-12-25T23:17:50.792877+00:00"
 }
