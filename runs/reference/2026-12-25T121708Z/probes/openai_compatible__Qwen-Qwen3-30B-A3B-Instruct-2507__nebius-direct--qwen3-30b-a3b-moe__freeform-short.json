@@ -1,0 +1,131 @@
+{
+ "target": {
+  "provider": "openai_compatible",
+  "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "base_url": "https://api.tokenfactory.nebius.com/v1",
+  "label": "Nebius direct (Qwen3 30B-A3B MoE)"
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://api.tokenfactory.nebius.com/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-25T12:24:38.871919+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to precision limits in representing the intermediate sums. This non-associativity arises from the finite number of bits used to represent floating-point numbers, which causes truncation and loss of accuracy when values exceed the representable range.",
+   "sha256": "8b9b0e18515af217c974ae60999c4396e6d348e1ed3c53b22fbaee9ce830c068",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 1060
+  },
+  {
+   "ts": "2026-12-25T12:24:38.872243+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the finite precision of floating-point representations can introduce rounding errors during intermediate calculations. When adding three numbers, the order in which operations are performed can affect which intermediate results are rounded, leading to different final outcomes. For example, (a + b) + c may yield a different result than a + (b + c) due to differing rounding at each step.",
+   "sha256": "5bdc519174861e11e7ead514ef11f948004e7586fa6a56cb27427356f82fa915",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 990
+  },
+  {
+   "ts": "2026-12-25T12:24:38.873276+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to precision limits in representing the intermediate sums. This non-associativity arises from the finite number of bits used to represent floating-point numbers, which causes loss of precision when numbers of vastly different magnitudes are added.",
+   "sha256": "3443083dc551377a686388c90c0677ab4ac77d8396f8f1706badc19fdbf267a0",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 1149
+  },
+  {
+   "ts": "2026-12-25T12:24:38.874407+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to precision limits in representing the intermediate sums. This non-associativity arises from the finite number of bits used to represent floating-point numbers, which causes truncation and loss of accuracy when values exceed the representable range.",
+   "sha256": "8b9b0e18515af217c974ae60999c4396e6d348e1ed3c53b22fbaee9ce830c068",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 1064
+  },
+  {
+   "ts": "2026-12-25T12:24:38.880294+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the finite precision of floating-point representations can introduce rounding errors during intermediate calculations. When adding three numbers, the order in which operations are performed can affect which intermediate results are rounded, leading to different final outcomes. For example, (a + b) + c may yield a different result than a + (b + c) due to differing rounding at each step.",
+   "sha256": "5bdc519174861e11e7ead514ef11f948004e7586fa6a56cb27427356f82fa915",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 982
+  },
+  {
+   "ts": "2026-12-25T12:24:38.881261+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the finite precision of floating-point representations can introduce rounding errors during intermediate calculations. When adding three numbers, the order in which operations are performed can affect which intermediate results are rounded, leading to different final outcomes. For example, (a + b) + c may yield a different result than a + (b + c) due to differing rounding at each step.",
+   "sha256": "5bdc519174861e11e7ead514ef11f948004e7586fa6a56cb27427356f82fa915",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 980
+  },
+  {
+   "ts": "2026-12-25T12:24:38.883302+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to precision limits in representing the intermediate sums. This non-associativity arises from the finite number of bits used to represent floating-point numbers, which causes truncation and loss of accuracy when values exceed the representable range.",
+   "sha256": "8b9b0e18515af217c974ae60999c4396e6d348e1ed3c53b22fbaee9ce830c068",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 1055
+  },
+  {
+   "ts": "2026-12-25T12:24:38.885421+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, adding a very small number to a large number may result in no change due to limited precision, but the outcome can vary if the order of operations is altered. As a result, (a + b) + c may not equal a + (b + c) in floating-point arithmetic.",
+   "sha256": "9294772d5f6d9801fd70c92eaf2f4b795d4656760fc96a9db8b5cfb6fef0a4b4",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 1113
+  },
+  {
+   "ts": "2026-12-25T12:24:50.022952+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can accumulate differently depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to precision limits in representing intermediate values. This discrepancy arises because floating-point numbers have finite precision, causing loss of significance when adding numbers of vastly different magnitudes.",
+   "sha256": "a95631b59f8e1ad531d96612d4a0834a551a6bbeb08fa258f6c13648d1827d07",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 889
+  },
+  {
+   "ts": "2026-12-25T12:25:00.911894+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because rounding errors introduced during each operation can vary depending on the order of computation. For example, (a + b) + c may yield a different result than a + (b + c) due to intermediate rounding. This occurs because floating-point numbers have limited precision, so the order in which additions are performed affects which bits are lost during rounding.",
+   "sha256": "e7df609859681c4818147db7c306bd1d17beb86aa3357f65e4310c442698e481",
+   "fingerprint": null,
+   "model_version": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "latency_ms": 808
+  }
+ ]
+}

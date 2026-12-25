@@ -1,0 +1,131 @@
+{
+ "target": {
+  "provider": "openai_compatible",
+  "model": "openai/gpt-oss-120b",
+  "base_url": "https://api.tokenfactory.nebius.com/v1",
+  "label": "Nebius direct (gpt-oss-120b, vLLM fingerprint)"
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://api.tokenfactory.nebius.com/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "openai/gpt-oss-120b",
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-25T12:23:04.269800+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total by 85:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nThe integer part tells us the number of completely filled trucks: **51 trucks**.\n\n**Step\u202f3: Find the number of boxes left over**  \nBoxes used by 51 full trucks:  \n\\(51 \\times 85 = 4\u202f335\\) boxes  \n\nRemaining boxes:  \n\\(4\u202f347 - 4\u202f335 = 12\\) boxes  \n\n**Result**  \n- Fully loaded trucks needed: **51**  \n- Boxes that remain unshipped: **12**  \n\n**ANSWER: 51,12**",
+   "sha256": "e4db9d2f07e1b5fe79a0d21142cddc546edb675144ef471bfee790427e2a8a82",
+   "fingerprint": "vllm-v0.22.0-tp4-caa87454",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 2055
+  },
+  {
+   "ts": "2026-12-25T12:23:04.270061+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total by 85:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nThe integer part tells us the number of completely filled trucks: **51 trucks**.\n\n**Step\u202f3: Find the number of boxes left over**  \nBoxes used by 51 full trucks:  \n\\(51 \\times 85 = 4\u202f335\\) boxes  \n\nRemaining boxes:  \n\\(4\u202f347 - 4\u202f335 = 12\\) boxes  \n\n**Result**  \n- Fully loaded trucks needed: **51**  \n- Boxes that remain unshipped: **12**  \n\n**ANSWER: 51,12**",
+   "sha256": "e4db9d2f07e1b5fe79a0d21142cddc546edb675144ef471bfee790427e2a8a82",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1856
+  },
+  {
+   "ts": "2026-12-25T12:23:04.271274+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\)  \n\nSo the warehouse holds **4\u202f347 boxes**.\n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck can carry 85 boxes.\n\nDivide the total number of boxes by the truck capacity:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part:\n\n\\[\n\\text{Full trucks} = 51\n\\]\n\n**Step\u202f3: Find how many boxes are loaded onto those trucks**  \n\n\\(51 \\text{ trucks} \\times 85 \\text{ boxes/truck} = 4\u202f335 \\text{ boxes}\\)\n\n**Step\u202f4: Compute the remaining (unshipped) boxes**  \n\n\\[\n4\u202f347 \\text{ total boxes} - 4\u202f335 \\text{ loaded boxes} = 12 \\text{ boxes}\n\\]\n\n**Result**\n\n- Fully loaded trucks needed: **51**  \n- Boxes left unshipped: **12**\n\n**ANSWER: 51,12**",
+   "sha256": "52c8f75ce4e1488d5809ec76123b4249f6b5a38c6f35248d01c852bfcce48068",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1994
+  },
+  {
+   "ts": "2026-12-25T12:23:04.272399+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\[\n1\u202f284 + 907 = 2\u202f191 \\\\\n2\u202f191 + 2\u202f156 = 4\u202f347 \\text{ boxes}\n\\]\n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.\n\nFind the greatest integer \\(k\\) such that \\(85k \\le 4\u202f347\\).\n\n\\[\n85 \\times 50 = 4\u202f250 \\\\\n85 \\times 51 = 4\u202f335 \\\\\n85 \\times 52 = 4\u202f420 \\; (> 4\u202f347)\n\\]\n\nSo the maximum number of completely filled trucks is **51**.\n\n**Step\u202f3: Compute the boxes left over after loading those trucks**  \n\n\\[\n\\text{Boxes used} = 51 \\times 85 = 4\u202f335 \\\\\n\\text{Remaining boxes} = 4\u202f347 - 4\u202f335 = 12\n\\]\n\n**Result**\n\n- Fully loaded trucks needed: **51**  \n- Boxes that remain unshipped: **12**\n\n**ANSWER: 51,12**",
+   "sha256": "dff24c1aebbb82d46f8c216723504277f6358aa591784c698731f78686a3c830",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1943
+  },
+  {
+   "ts": "2026-12-25T12:23:04.278276+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\)  \n\nSo the warehouse holds **4\u202f347 boxes**.\n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck can carry 85 boxes.\n\nDivide the total number of boxes by the truck capacity:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part:\n\n\\[\n\\text{Full trucks} = 51\n\\]\n\n**Step\u202f3: Find how many boxes are loaded onto those trucks**  \n\n\\(51 \\text{ trucks} \\times 85 \\text{ boxes/truck} = 4\u202f335 \\text{ boxes}\\)\n\n**Step\u202f4: Compute the remaining (unshipped) boxes**  \n\n\\[\n4\u202f347 \\text{ total boxes} - 4\u202f335 \\text{ loaded boxes} = 12 \\text{ boxes}\n\\]\n\n**Result**\n\n- Fully loaded trucks needed: **51**  \n- Boxes left unshipped: **12**\n\n**ANSWER: 51,12**",
+   "sha256": "52c8f75ce4e1488d5809ec76123b4249f6b5a38c6f35248d01c852bfcce48068",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 2177
+  },
+  {
+   "ts": "2026-12-25T12:23:04.279262+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nFind the greatest integer \\(k\\) such that \\(85k \\le 4\u202f347\\).\n\n\\[\n85 \\times 50 = 4\u202f250 \\\\\n85 \\times 51 = 4\u202f250 + 85 = 4\u202f335 \\\\\n85 \\times 52 = 4\u202f335 + 85 = 4\u202f420 > 4\u202f347\n\\]\n\nSo the maximum number of completely filled trucks is **51**.\n\n**Step\u202f3: Compute the boxes left over**  \nBoxes used by 51 trucks: \\(85 \\times 51 = 4\u202f335\\)  \n\nRemaining boxes:  \n\\(4\u202f347 - 4\u202f335 = 12\\)\n\n---\n\n**ANSWER: 51,12**",
+   "sha256": "61d6a435d4860a200a6f57acd73d163ea2cc4027681a70284d01a88d93759b08",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 2111
+  },
+  {
+   "ts": "2026-12-25T12:23:04.281257+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total boxes by the truck capacity:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part: **51 trucks**.\n\n**Step\u202f3: Calculate how many boxes are shipped on those full trucks**  \n\n\\(51 \\text{ trucks} \\times 85 \\text{ boxes/truck} = 4\u202f335\\) boxes shipped.\n\n**Step\u202f4: Find the remaining unshipped boxes**  \n\n\\(4\u202f347 \\text{ total boxes} - 4\u202f335 \\text{ shipped boxes} = 12\\) boxes left.\n\n---\n\n**ANSWER: 51,12**",
+   "sha256": "4106b501e481a05092d0c6ac98b6293be16fd7225a4a7749e63b46117cfda5f7",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1889
+  },
+  {
+   "ts": "2026-12-25T12:23:04.283399+00:00",
+   "mode": "burst",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total boxes by the truck capacity:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part: **51 trucks**.\n\n**Step\u202f3: Calculate how many boxes are shipped on those full trucks**  \n\n\\(51 \\text{ trucks} \\times 85 \\text{ boxes/truck} = 4\u202f335\\) boxes shipped.\n\n**Step\u202f4: Find the remaining unshipped boxes**  \n\n\\(4\u202f347 \\text{ total boxes} - 4\u202f335 \\text{ shipped boxes} = 12\\) boxes left.\n\n---\n\n**ANSWER: 51,12**",
+   "sha256": "4106b501e481a05092d0c6ac98b6293be16fd7225a4a7749e63b46117cfda5f7",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1887
+  },
+  {
+   "ts": "2026-12-25T12:23:16.456667+00:00",
+   "mode": "serial",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\) boxes  \n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total by 85:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part: **51 trucks**.\n\n**Step\u202f3: Calculate how many boxes those 51 trucks carry**  \n\n\\(51 \\times 85 = 4\u202f335\\) boxes.\n\n**Step\u202f4: Find the remaining boxes**  \n\n\\(4\u202f347 - 4\u202f335 = 12\\) boxes are left unshipped.\n\n---\n\n**ANSWER: 51,12**",
+   "sha256": "83d678270555e0b15cd90c1c413a45354ce661acc61590bd0f4c49c2efc6ab5a",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 2126
+  },
+  {
+   "ts": "2026-12-25T12:23:28.582602+00:00",
+   "mode": "serial",
+   "text": "**Step\u202f1: Add the boxes on all three floors**  \n- First floor: 1\u202f284 boxes  \n- Second floor: 907 boxes  \n- Third floor: 2\u202f156 boxes  \n\nTotal boxes  \n\\(1\u202f284 + 907 = 2\u202f191\\)  \n\\(2\u202f191 + 2\u202f156 = 4\u202f347\\)  \n\nSo the warehouse contains **4\u202f347 boxes**.\n\n**Step\u202f2: Determine how many full trucks can be loaded**  \nEach truck holds 85 boxes.  \nDivide the total boxes by the truck capacity:\n\n\\[\n\\frac{4\u202f347}{85} \\approx 51.14\n\\]\n\nOnly whole trucks can be fully loaded, so we take the integer part:\n\n\\(51\\) trucks can be completely filled.\n\n**Step\u202f3: Find the number of boxes left over**  \nBoxes used by 51 full trucks:  \n\\(51 \\times 85 = 4\u202f335\\)\n\nRemaining boxes:  \n\\(4\u202f347 - 4\u202f335 = 12\\)\n\n**Result**  \n- Fully loaded trucks needed: **51**  \n- Boxes that remain unshipped: **12**\n\n**ANSWER: 51,12**",
+   "sha256": "1af09632dc821b51d75bcc2c8fc65f88bfea9079fe2b5591ab9442df2abc3052",
+   "fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
+   "model_version": "openai/gpt-oss-120b",
+   "latency_ms": 1550
+  }
+ ]
+}
