@@ -1,0 +1,101 @@
+{
+ "target": {
+  "provider": "openai_compatible",
+  "model": "google/gemma-3-27b-it",
+  "base_url": "https://api.tokenfactory.nebius.com/v1",
+  "label": "Nebius direct (Gemma 3 27B dense)"
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://api.tokenfactory.nebius.com/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "google/gemma-3-27b-it",
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-26T13:22:35.249559+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 462
+  },
+  {
+   "ts": "2026-12-26T13:22:35.249836+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 422
+  },
+  {
+   "ts": "2026-12-26T13:22:35.251255+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 435
+  },
+  {
+   "ts": "2026-12-26T13:22:35.252437+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 434
+  },
+  {
+   "ts": "2026-12-26T13:22:35.257292+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 421
+  },
+  {
+   "ts": "2026-12-26T13:22:35.258586+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 428
+  },
+  {
+   "ts": "2026-12-26T13:22:35.262282+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 419
+  },
+  {
+   "ts": "2026-12-26T13:22:35.263422+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 420
+  },
+  {
+   "ts": "2026-12-26T13:22:45.712810+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 283
+  },
+  {
+   "ts": "2026-12-26T13:22:55.996213+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 404: {\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The model `google/gemma-3-27b-it` does not exist.\",\"param\":\"model\",\"code\":\"model_not_found\"},\"detail\":\"Invalid request. Please check the parameters and try again. Details: The model `google/gemma-3-27b-it` does not exist.\"}",
+   "latency_ms": 274
+  }
+ ]
+}

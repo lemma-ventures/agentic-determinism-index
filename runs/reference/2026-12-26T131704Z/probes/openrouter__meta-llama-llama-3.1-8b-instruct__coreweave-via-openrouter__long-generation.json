@@ -1,0 +1,112 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "CoreWeave via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "coreweave"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "long-generation",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a detailed technical explanation, around 600 words, of how a hash table handles collisions, covering separate chaining, open addressing, and resizing."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 1600
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 1600,
+   "messages": [
+    {
+     "content": "Write a detailed technical explanation, around 600 words, of how a hash table handles collisions, covering separate chaining, open addressing, and resizing.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "coreweave"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2026-12-26T13:22:14.533990+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 317
+  },
+  {
+   "ts": "2026-12-26T13:22:14.534278+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 348
+  },
+  {
+   "ts": "2026-12-26T13:22:14.535264+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 348
+  },
+  {
+   "ts": "2026-12-26T13:22:14.536382+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 367
+  },
+  {
+   "ts": "2026-12-26T13:22:14.542271+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 350
+  },
+  {
+   "ts": "2026-12-26T13:22:14.543259+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 462
+  },
+  {
+   "ts": "2026-12-26T13:22:14.545256+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 347
+  },
+  {
+   "ts": "2026-12-26T13:22:14.547418+00:00",
+   "mode": "burst",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 325
+  },
+  {
+   "ts": "2026-12-26T13:22:25.006876+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 118
+  },
+  {
+   "ts": "2026-12-26T13:22:35.124913+00:00",
+   "mode": "serial",
+   "error": "RuntimeError: HTTP 403: {\"error\":{\"message\":\"Workspace monthly budget of $50.00 exceeded. Contact your org admin. $50.01 of $50.00 used; resets 2027-01-01T00:00:00.000Z. Limit: Workspace budget \u2014 manage at https://openrouter.ai/workspaces/default/settings#budgets.\",\"code\":403,\"metadata\":{\"limit_source\":\"openrouter_workspace_budget\",\"remedy_hint\":\"Wait for the budget interval to reset (see metadata.resets_at), or ask your org admin to raise the workspace budget at https://openrouter.ai/workspaces/default/settings#budget",
+   "latency_ms": 123
+  }
+ ]
+}
