@@ -491,7 +491,7 @@
       "last_stack_id": "fp:Crusoe|mv:openai/gpt-oss-120b",
       "last_ts": "2026-12-19T09:17:01.265001+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1798291632.5298035,
+      "next_due_epoch": 1798877750.0927727,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 0,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-26T13:23:59.437067+00:00"
+  "updated": "2026-12-26T14:17:50.734278+00:00"
 }
