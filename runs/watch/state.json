@@ -484,8 +484,8 @@
       "last_fingerprint": "Crusoe",
       "last_mode_share": 0.2,
       "last_model_version": "openai/gpt-oss-120b",
-      "last_score_attempt_epoch": 1795717294.8185449,
-      "last_score_attempt_stamp": "2026-11-26T181704Z",
+      "last_score_attempt_epoch": 1798312837.125809,
+      "last_score_attempt_stamp": "2026-12-26T191751Z",
       "last_score_epoch": 1795717294.8185449,
       "last_score_stamp": "2026-11-26T181704Z",
       "last_stack_id": "fp:Crusoe|mv:openai/gpt-oss-120b",
@@ -494,7 +494,7 @@
       "next_due_epoch": 1798877750.0927727,
       "non_exact_streak": 3,
       "provider": "openrouter",
-      "score_failures": 0,
+      "score_failures": 1,
       "stable_streak": 18,
       "ticks": 67
     },
@@ -570,8 +570,8 @@
       "last_fingerprint": "default",
       "last_mode_share": 0.2,
       "last_model_version": "openai/gpt-oss-120b",
-      "last_score_attempt_epoch": 1795717294.8185449,
-      "last_score_attempt_stamp": "2026-11-26T181704Z",
+      "last_score_attempt_epoch": 1798312837.125809,
+      "last_score_attempt_stamp": "2026-12-26T191751Z",
       "last_score_epoch": 1795717294.8185449,
       "last_score_stamp": "2026-11-26T181704Z",
       "last_stack_id": "fp:default|mv:openai/gpt-oss-120b",
@@ -580,7 +580,7 @@
       "next_due_epoch": 1798463971.0329812,
       "non_exact_streak": 3,
       "provider": "openrouter",
-      "score_failures": 0,
+      "score_failures": 1,
       "stable_streak": 18,
       "ticks": 29
     },
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-26T18:17:36.377605+00:00"
+  "updated": "2026-12-26T19:20:37.125836+00:00"
 }
