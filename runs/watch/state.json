@@ -359,8 +359,8 @@
       "last_fingerprint": "fastcoe",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.3-70b-instruct",
-      "last_score_attempt_epoch": 1798229904.5755727,
-      "last_score_attempt_stamp": "2026-12-25T201701Z",
+      "last_score_attempt_epoch": 1798319924.0246966,
+      "last_score_attempt_stamp": "2026-12-26T211721Z",
       "last_score_epoch": 1794899957.0616074,
       "last_score_stamp": "2026-11-17T071731Z",
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
@@ -369,7 +369,7 @@
       "next_due_epoch": 1798398251.7010863,
       "non_exact_streak": 0,
       "provider": "openrouter",
-      "score_failures": 37,
+      "score_failures": 38,
       "stable_streak": 18,
       "ticks": 18
     },
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-26T20:17:04.839948+00:00"
+  "updated": "2026-12-26T21:18:44.024720+00:00"
 }
