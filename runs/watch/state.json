@@ -112,7 +112,7 @@
       "last_stack_id": "mv:google/gemma-3-27b-it",
       "last_ts": "2026-12-20T19:17:21.328258+00:00",
       "model": "google/gemma-3-27b-it",
-      "next_due_epoch": 1798391339.7544026,
+      "next_due_epoch": 1799002438.523962,
       "non_exact_streak": 4,
       "provider": "openai_compatible",
       "score_failures": 3,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2026-12-27T16:17:21.277122+00:00"
+  "updated": "2026-12-27T17:17:51.232886+00:00"
 }
