@@ -1,6 +1,6 @@
 {
  "feed_version": 1,
- "generated_at": "2026-12-30T17:26:10.544268Z",
+ "generated_at": "2026-12-31T18:26:12.150431Z",
  "latest_score_as_of": "2026-12-25T121708Z",
  "methodology": "METHODOLOGY.md v0.2 - green = same bytes for the same request over >= 3 consecutive runs spanning >= 72 h; not a certification",
  "n_runs": 86,
