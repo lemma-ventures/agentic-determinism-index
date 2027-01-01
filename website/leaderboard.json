@@ -1,9 +1,9 @@
 {
  "feed_version": 1,
- "generated_at": "2026-12-31T18:26:12.150431Z",
- "latest_score_as_of": "2026-12-25T121708Z",
+ "generated_at": "2027-01-01T00:20:56.819450Z",
+ "latest_score_as_of": "2027-01-01T001721Z",
  "methodology": "METHODOLOGY.md v0.2 - green = same bytes for the same request over >= 3 consecutive runs spanning >= 72 h; not a certification",
- "n_runs": 86,
+ "n_runs": 87,
  "parked": [
   {
    "display": "EigenAI (EigenCloud, bit-exact claim)",
@@ -78,7 +78,7 @@
    "reason": "OpenRouter serves this free model only to listed agentic apps (HTTP 403 for any other caller), and its endpoint is not zero-data-retention. Never scored."
   }
  ],
- "run_stamp": "2026-12-25T121708Z",
+ "run_stamp": "2027-01-01T001721Z",
  "tuples": [
   {
    "base_url": null,
@@ -409,6 +409,35 @@
    "streak": 0
   },
   {
+   "base_url": null,
+   "deterministic_runs": 0,
+   "display": "Crusoe via OpenRouter (gpt-oss-120b, ZDR)",
+   "exact_match_rate": 0.25,
+   "green": false,
+   "held_hours": 0.0,
+   "held_since": "",
+   "label": "Crusoe via OpenRouter (gpt-oss-120b, ZDR)",
+   "mean_mode_share": 0.5,
+   "medal": "",
+   "model": "openai/gpt-oss-120b",
+   "parked_reason": "",
+   "provider": "openrouter",
+   "provider_prefs": {
+    "allow_fallbacks": false,
+    "order": [
+     "crusoe"
+    ]
+   },
+   "rank": 13,
+   "replay_checks": 12,
+   "replay_rate": 0.25,
+   "runs_seen": 4,
+   "score": 35.0,
+   "score_as_of": "2027-01-01T001721Z",
+   "status": "active",
+   "streak": 0
+  },
+  {
    "base_url": "https://api.tokenfactory.nebius.com/v1",
    "deterministic_runs": 0,
    "display": "Nebius direct (gpt-oss-120b, vLLM fingerprint)",
@@ -423,7 +452,7 @@
    "parked_reason": "",
    "provider": "openai_compatible",
    "provider_prefs": null,
-   "rank": 13,
+   "rank": 14,
    "replay_checks": 16,
    "replay_rate": 0.3125,
    "runs_seen": 5,
@@ -452,7 +481,7 @@
      "siliconflow"
     ]
    },
-   "rank": 14,
+   "rank": 15,
    "replay_checks": 14,
    "replay_rate": 0.2857,
    "runs_seen": 6,
@@ -476,7 +505,7 @@
    "parked_reason": "",
    "provider": "openai_compatible",
    "provider_prefs": null,
-   "rank": 15,
+   "rank": 16,
    "replay_checks": 16,
    "replay_rate": 0.25,
    "runs_seen": 5,
@@ -505,7 +534,7 @@
      "novita"
     ]
    },
-   "rank": 16,
+   "rank": 17,
    "replay_checks": 13,
    "replay_rate": 0.2308,
    "runs_seen": 5,
@@ -534,7 +563,7 @@
      "amazon-bedrock"
     ]
    },
-   "rank": 17,
+   "rank": 18,
    "replay_checks": 18,
    "replay_rate": 0.2778,
    "runs_seen": 7,
@@ -563,7 +592,7 @@
      "together"
     ]
    },
-   "rank": 18,
+   "rank": 19,
    "replay_checks": 8,
    "replay_rate": 0.25,
    "runs_seen": 3,
@@ -587,41 +616,12 @@
    "parked_reason": "",
    "provider": "openai_compatible",
    "provider_prefs": null,
-   "rank": 19,
+   "rank": 20,
    "replay_checks": 8,
    "replay_rate": 0.0,
    "runs_seen": 3,
    "score": 29.0,
    "score_as_of": "2026-10-26T101705Z",
-   "status": "active",
-   "streak": 0
-  },
-  {
-   "base_url": null,
-   "deterministic_runs": 0,
-   "display": "Crusoe via OpenRouter (gpt-oss-120b, ZDR)",
-   "exact_match_rate": 0.0,
-   "green": false,
-   "held_hours": 0.0,
-   "held_since": "",
-   "label": "Crusoe via OpenRouter (gpt-oss-120b, ZDR)",
-   "mean_mode_share": 0.425,
-   "medal": "",
-   "model": "openai/gpt-oss-120b",
-   "parked_reason": "",
-   "provider": "openrouter",
-   "provider_prefs": {
-    "allow_fallbacks": false,
-    "order": [
-     "crusoe"
-    ]
-   },
-   "rank": 20,
-   "replay_checks": 8,
-   "replay_rate": 0.25,
-   "runs_seen": 3,
-   "score": 27.0,
-   "score_as_of": "2026-11-26T181704Z",
    "status": "active",
    "streak": 0
   },
