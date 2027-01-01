@@ -1,0 +1,453 @@
+[
+ {
+  "provider": "openai_compatible",
+  "model": "google/gemma-3-27b-it",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 0,
+  "errors": 10,
+  "label": "Nebius direct (Gemma 3 27B dense)"
+ },
+ {
+  "provider": "openai_compatible",
+  "model": "google/gemma-3-27b-it",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 0,
+  "errors": 10,
+  "label": "Nebius direct (Gemma 3 27B dense)"
+ },
+ {
+  "provider": "openai_compatible",
+  "model": "google/gemma-3-27b-it",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 0,
+  "errors": 10,
+  "label": "Nebius direct (Gemma 3 27B dense)"
+ },
+ {
+  "provider": "openai_compatible",
+  "model": "google/gemma-3-27b-it",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 0,
+  "errors": 10,
+  "label": "Nebius direct (Gemma 3 27B dense)"
+ },
+ {
+  "provider": "openrouter",
+  "model": "amazon/nova-lite-v1",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 7,
+  "byte_identical": false,
+  "mode_share": 0.4,
+  "mode_sha256": "8d2421a62109c9aefc58ea721f75fd9f6e8253216f3b246a681e605bfdbef24b",
+  "first_divergence_char": 167,
+  "fingerprints": [
+   "Amazon Bedrock"
+  ],
+  "model_versions": [
+   "amazon/nova-lite-v1"
+  ],
+  "label": "Amazon Bedrock via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "amazon/nova-lite-v1",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "93d6aa59a0128f4266500384da989fb7c0d4dca55b6d58221e4acd8991671baa",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "Amazon Bedrock"
+  ],
+  "model_versions": [
+   "amazon/nova-lite-v1"
+  ],
+  "json_parse_rate": 0.0,
+  "distinct_canonical_json": null,
+  "label": "Amazon Bedrock via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "amazon/nova-lite-v1",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 10,
+  "byte_identical": false,
+  "mode_share": 0.1,
+  "mode_sha256": "b508f898eae97c45cc9f4cff67ae4ec48f6c942d1c74a46712f7c0edd11cf7e0",
+  "first_divergence_char": 205,
+  "fingerprints": [
+   "Amazon Bedrock"
+  ],
+  "model_versions": [
+   "amazon/nova-lite-v1"
+  ],
+  "label": "Amazon Bedrock via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "amazon/nova-lite-v1",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 10,
+  "byte_identical": false,
+  "mode_share": 0.1,
+  "mode_sha256": "76b8a2c3e3b2c6dd64a737cf913b8f9945aec28afa5d37bcef7a1b862bf830dd",
+  "first_divergence_char": 93,
+  "fingerprints": [
+   "Amazon Bedrock"
+  ],
+  "model_versions": [
+   "amazon/nova-lite-v1"
+  ],
+  "label": "Amazon Bedrock via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 3,
+  "byte_identical": false,
+  "mode_share": 0.8,
+  "mode_sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+  "first_divergence_char": 182,
+  "fingerprints": [
+   "CoreWeave"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "CoreWeave via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "9556214339a24b82b0455cb823f60e7f131a38eb2cb6d66e0838beaff1172f4f",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "CoreWeave"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "json_parse_rate": 1.0,
+  "distinct_canonical_json": 1,
+  "label": "CoreWeave via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 5,
+  "byte_identical": false,
+  "mode_share": 0.4,
+  "mode_sha256": "54481f7dfbf67ca83bae0ed0d166e8db233feed637f76bbc5cf945dbc58410ab",
+  "first_divergence_char": 188,
+  "fingerprints": [
+   "CoreWeave"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "CoreWeave via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 5,
+  "byte_identical": false,
+  "mode_share": 0.3,
+  "mode_sha256": "3c26be11a1af98c3a17b7b578f207ad717437f24b1ae967165064a82f32b121c",
+  "first_divergence_char": 99,
+  "fingerprints": [
+   "CoreWeave"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "CoreWeave via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "DeepInfra"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "DeepInfra via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "9556214339a24b82b0455cb823f60e7f131a38eb2cb6d66e0838beaff1172f4f",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "DeepInfra"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "json_parse_rate": 1.0,
+  "distinct_canonical_json": 1,
+  "label": "DeepInfra via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "f7acaa7fd3073ed914c5b3fe95e82d1d9f3198548954bdc810751e702379b397",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "DeepInfra"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "DeepInfra via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "DeepInfra"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "DeepInfra via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "632285101437176d8086aae628bbd09551bce2a34786698c7fd77b3dcbc2a04f",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "fp_020e283281"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "Groq via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "a5a93d9ef3f6a9d90546f55892ca4fb68795d40c319d658a894e9d177aef9549",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "fp_020e283281",
+   "fp_03e8423237",
+   "fp_4387d3edbb",
+   "fp_6a1eabf260"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "json_parse_rate": 1.0,
+  "distinct_canonical_json": 1,
+  "label": "Groq via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "52c7af67d0ac18aa3ee8d03af4b80f13efb1de8206b1f9c921c986ea9dd80b3c",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "fp_020e283281",
+   "fp_03e8423237"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "Groq via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 2,
+  "byte_identical": false,
+  "mode_share": 0.9,
+  "mode_sha256": "e3c92e76851066d9f460a8985de3896f7cd0b37f82cbe37569dc7b89eab72c61",
+  "first_divergence_char": 636,
+  "fingerprints": [
+   "fp_020e283281",
+   "fp_6a1eabf260"
+  ],
+  "model_versions": [
+   "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "label": "Groq via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "case": "freeform-short",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 6,
+  "byte_identical": false,
+  "mode_share": 0.4,
+  "mode_sha256": "625fd34970039458a42f64775727c7455a9c48ce222f15bc3097ab3b3757f9dd",
+  "first_divergence_char": 179,
+  "fingerprints": [
+   "fp_12d3b0b987"
+  ],
+  "model_versions": [
+   "openai/gpt-4o-mini"
+  ],
+  "label": "Azure via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "case": "json-extract",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 1,
+  "byte_identical": true,
+  "mode_share": 1.0,
+  "mode_sha256": "c7b4a06e23b8846028bb74be13437e776e493e051ec04dcdcc7e9fd87866e5cc",
+  "first_divergence_char": null,
+  "fingerprints": [
+   "fp_12d3b0b987"
+  ],
+  "model_versions": [
+   "openai/gpt-4o-mini"
+  ],
+  "json_parse_rate": 1.0,
+  "distinct_canonical_json": 1,
+  "label": "Azure via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "case": "long-generation",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 10,
+  "byte_identical": false,
+  "mode_share": 0.1,
+  "mode_sha256": "105a7737863364558e9bc16eadca89d30e972f161aa296188c91163ea3901a65",
+  "first_divergence_char": 129,
+  "fingerprints": [
+   "fp_12d3b0b987"
+  ],
+  "model_versions": [
+   "openai/gpt-4o-mini"
+  ],
+  "label": "Azure via OpenRouter"
+ },
+ {
+  "provider": "openrouter",
+  "model": "openai/gpt-4o-mini",
+  "case": "reasoning-arith",
+  "n": 10,
+  "n_ok": 10,
+  "errors": 0,
+  "distinct": 5,
+  "byte_identical": false,
+  "mode_share": 0.4,
+  "mode_sha256": "786f822b845716772fa47d16213358ea4d75f19ea642414ee5bd6fe547194436",
+  "first_divergence_char": 334,
+  "fingerprints": [
+   "fp_12d3b0b987"
+  ],
+  "model_versions": [
+   "openai/gpt-4o-mini"
+  ],
+  "label": "Azure via OpenRouter"
+ }
+]

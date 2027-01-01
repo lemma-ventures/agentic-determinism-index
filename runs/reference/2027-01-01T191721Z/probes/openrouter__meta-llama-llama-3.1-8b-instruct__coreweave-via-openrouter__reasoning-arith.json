@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "CoreWeave via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "coreweave"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "coreweave"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2027-01-01T19:24:57.759663+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4347\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4347 \u00f7 85 = 51.0\n\nSince we can't have a fraction of a truck, we round down to 51 trucks.\n\nTo find the number of boxes remaining, we multiply the number of boxes each truck can carry by the number of trucks:\n\n51 \u00d7 85 = 4335\n\nThen, we subtract the number of boxes shipped from the total number of boxes:\n\n4347 - 4335 = 12\n\nANSWER: 51,12",
+   "sha256": "3c26be11a1af98c3a17b7b578f207ad717437f24b1ae967165064a82f32b121c",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1355
+  },
+  {
+   "ts": "2027-01-01T19:24:57.759919+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4247\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to 49 trucks. This means that 49 trucks will be fully loaded.\n\nTo find the number of boxes remaining, we multiply the number of fully loaded trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n49 \u00d7 85 = 4185\n4247 - 4185 = 62\n\nSo, 49 trucks will be fully loaded, and 62 boxes will remain unshipped.\n\nANSWER: 49,62",
+   "sha256": "33454096ac29659c4384c104a0cca19efda956b42939be49fafe1d3770594c0f",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1562
+  },
+  {
+   "ts": "2027-01-01T19:24:57.761268+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4347\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4347 \u00f7 85 = 51.0\n\nSince we can't have a fraction of a truck, we round down to 51 trucks.\n\nTo find the number of boxes remaining, we multiply the number of boxes each truck can carry by the number of trucks:\n\n51 \u00d7 85 = 4335\n\nThen, we subtract the number of boxes shipped from the total number of boxes:\n\n4347 - 4335 = 12\n\nANSWER: 51,12",
+   "sha256": "3c26be11a1af98c3a17b7b578f207ad717437f24b1ae967165064a82f32b121c",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1396
+  },
+  {
+   "ts": "2027-01-01T19:24:57.762382+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4247\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to 49 trucks. This means that 49 trucks will be fully loaded.\n\nTo find the number of boxes remaining, we multiply the number of fully loaded trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n49 \u00d7 85 = 4155\n4247 - 4155 = 92\n\nSo, 92 boxes remain unshipped.\n\nANSWER: 49,92",
+   "sha256": "83d26a34916e32aa8acfe36d1ade131f0bfee3346c1b84e127b9530c71fa9580",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1480
+  },
+  {
+   "ts": "2027-01-01T19:24:57.768322+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4247\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to 49 trucks. To find the number of boxes remaining, we multiply the number of trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n49 \u00d7 85 = 4185\n4247 - 4185 = 62\n\nANSWER: 49,62",
+   "sha256": "fd92a5159530bf427fb98e72695707f34ec35ed1a6a9f9d88a093bbdcfae34ee",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1347
+  },
+  {
+   "ts": "2027-01-01T19:24:57.769285+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4347\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4347 \u00f7 85 = 51.0\n\nSince we can't have a fraction of a truck, we round down to 51 trucks.\n\nTo find the number of boxes remaining, we multiply the number of boxes each truck can carry by the number of trucks:\n\n51 \u00d7 85 = 4335\n\nThen, we subtract the number of boxes shipped from the total number of boxes:\n\n4347 - 4335 = 12\n\nANSWER: 51,12",
+   "sha256": "3c26be11a1af98c3a17b7b578f207ad717437f24b1ae967165064a82f32b121c",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1374
+  },
+  {
+   "ts": "2027-01-01T19:24:57.770068+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4247\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to 49 trucks. To find the number of boxes remaining, we multiply the number of trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n49 \u00d7 85 = 4185\n4247 - 4185 = 62\n\nANSWER: 49,62",
+   "sha256": "fd92a5159530bf427fb98e72695707f34ec35ed1a6a9f9d88a093bbdcfae34ee",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1378
+  },
+  {
+   "ts": "2027-01-01T19:24:57.773268+00:00",
+   "mode": "burst",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4247\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4247 \u00f7 85 = 49.91\n\nSince we can't have a fraction of a truck, we round down to 49 trucks. To find the number of boxes remaining, we multiply the number of trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n49 \u00d7 85 = 4185\n4247 - 4185 = 62\n\nANSWER: 49,62",
+   "sha256": "fd92a5159530bf427fb98e72695707f34ec35ed1a6a9f9d88a093bbdcfae34ee",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1379
+  },
+  {
+   "ts": "2027-01-01T19:25:09.322510+00:00",
+   "mode": "serial",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4347\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4347 \u00f7 85 = 51.0\n\nSince we can't have a fraction of a truck, we round down to 51 trucks. To find the number of boxes remaining, we multiply the number of trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n51 * 85 = 4335\n4347 - 4335 = 12\n\nANSWER: 51,12",
+   "sha256": "6d92fe76e4d3b3c511181758617b6179c160ec72e61ab09c4dfa226dd3a3fc0d",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1234
+  },
+  {
+   "ts": "2027-01-01T19:25:20.556932+00:00",
+   "mode": "serial",
+   "text": "To find the total number of boxes, we add the number of boxes on each floor:\n\n1284 + 907 + 2156 = 4347\n\nNext, we divide the total number of boxes by the number of boxes each truck can carry to find the number of fully loaded trucks:\n\n4347 \u00f7 85 = 51.0\n\nSince we can't have a fraction of a truck, we round down to 51 trucks. To find the number of boxes remaining, we multiply the number of trucks by the number of boxes each truck can carry, then subtract this from the total number of boxes:\n\n51 * 85 = 4335\n4347 - 4335 = 12\n\nANSWER: 51,12",
+   "sha256": "6d92fe76e4d3b3c511181758617b6179c160ec72e61ab09c4dfa226dd3a3fc0d",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1249
+  }
+ ]
+}

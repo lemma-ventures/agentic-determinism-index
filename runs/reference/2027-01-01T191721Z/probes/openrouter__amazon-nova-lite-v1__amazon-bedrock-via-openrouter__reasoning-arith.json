@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "amazon/nova-lite-v1",
+  "label": "Amazon Bedrock via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "amazon-bedrock"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "amazon/nova-lite-v1",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "amazon-bedrock"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2027-01-01T19:23:02.838267+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we will follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine how many boxes remain unshipped:**\n   Since we have 4347 boxes and we can ship 4420 boxes with 52 trucks, the number of boxes that remain unshipped is:\n   \\[\n   4420 - 4347 = 73\n   \\]\n   However, since we can't ship more boxes than we have, the correct interpretation is that we only need 51 trucks to ship all the boxes, and the remaining boxes will be the leftover after shipping with 51 trucks.\n   \\[\n   51 \\times 85 = 4335\n   \\]\n   \\[\n   4347 - 4335 = 12\n   \\]\n\nThus, the number of fully loaded trucks needed is 51, and the number of boxes remaining unshipped is 12.\n\n**ANSWER: 51,12**",
+   "sha256": "76b8a2c3e3b2c6dd64a737cf913b8f9945aec28afa5d37bcef7a1b862bf830dd",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1678
+  },
+  {
+   "ts": "2027-01-01T19:23:02.838534+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we need to follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we get 52 fully loaded trucks.\n\n3. **Calculate the number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since the total number of boxes is 4347, and 4420 boxes can be shipped with 52 trucks, the number of boxes that remain unshipped is:\n   \\[\n   4420 - 4347 = 73\n   \\]\n\nThus, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 73.\n\n**ANSWER: 52,73**",
+   "sha256": "50a00cf12f19ff587148b6336973cee85992d400489edcdf8b8d9b61eb51afc7",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 2257
+  },
+  {
+   "ts": "2027-01-01T19:23:02.840286+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we need to follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we get 52 fully loaded trucks.\n\n3. **Calculate the number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Subtract the number of boxes that can be shipped from the total number of boxes.\n   \\[\n   4347 - 4420 = -73\n   \\]\n   Since we can't have a negative number of boxes, this indicates that we have more boxes than we need for 52 fully loaded trucks. This means we need to adjust our calculation to ensure we don't overshoot the total number of boxes.\n\n   Instead, let's calculate the number of boxes that can be shipped with 51 fully loaded trucks:\n   \\[\n   51 \\times 85 = 4335\n   \\]\n   Now, subtract this from the total number of boxes to find the remaining boxes:\n   \\[\n   4347 - 4335 = 12\n   \\]\n\nThus, 51 fully loaded trucks are needed, and 12 boxes remain unshipped.\n\n**ANSWER: 51,12**",
+   "sha256": "c6714c70f4a1bf92d74520975d8dcdcc48e57ec481761a491d040456207cad70",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1947
+  },
+  {
+   "ts": "2027-01-01T19:23:02.841413+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we will follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since we have 4347 boxes in total and we can ship 4420 boxes with 52 trucks (which is more than we have), we need to find out how many boxes are left after shipping the maximum number of boxes possible.\n   \\[\n   4347 - (51 \\times 85) = 4347 - 4335 = 12\n   \\]\n   So, 12 boxes remain unshipped.\n\nTherefore, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 12.\n\n\\[\n\\text{ANSWER: } 52,12\n\\]",
+   "sha256": "803d1b5991d8fa42d00bf2496dfbead0edd7ea97b8397129b8fe3b0dc756be95",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1951
+  },
+  {
+   "ts": "2027-01-01T19:23:02.847276+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we will follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Subtract the number of boxes that can be shipped from the total number of boxes:\n   \\[\n   4347 - 4420 = -73\n   \\]\n   Since we can't have a negative number of boxes, this indicates that we have more boxes than we need for 52 fully loaded trucks. This means we need to adjust our calculation to ensure we don't overshoot the total number of boxes.\n\n   Instead, let's calculate the number of boxes that can be shipped with 51 fully loaded trucks:\n   \\[\n   51 \\times 85 = 4335\n   \\]\n   Now, calculate the remaining boxes:\n   \\[\n   4347 - 4335 = 12\n   \\]\n\nThus, we need 52 fully loaded trucks, and there will be 12 boxes remaining unshipped.\n\n**ANSWER: 52,12**",
+   "sha256": "0449906772a6ce8fd7fa3c82aa2a29580a7fb83ec7f1b2d075fbb1def823e08f",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1698
+  },
+  {
+   "ts": "2027-01-01T19:23:02.848257+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we need to follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of each truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Subtract the number of boxes that can be shipped from the total number of boxes.\n   \\[\n   4347 - 4420 = -73\n   \\]\n   Since we can't have a negative number of boxes, this indicates that we have more boxes than we need for 52 fully loaded trucks. This means we only need 51 fully loaded trucks and there will be some boxes left over.\n\n5. **Recalculate with 51 fully loaded trucks:**\n   \\[\n   51 \\times 85 = 4335\n   \\]\n   Now, subtract this from the total number of boxes to find the remaining boxes.\n   \\[\n   4347 - 4335 = 12\n   \\]\n\nThus, we need 51 fully loaded trucks and there will be 12 boxes remaining unshipped.\n\n**ANSWER: 51,12**",
+   "sha256": "2308d0dfcca6c58093cf2520049a1d0bfd58d1e16c789a3ebef58fd7968669bf",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1900
+  },
+  {
+   "ts": "2027-01-01T19:23:02.849393+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we need to follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since we have 4347 boxes and we can ship 4420 boxes with 52 trucks (which is more than we have), we need to find out how many boxes are left after shipping the maximum number of boxes that can be shipped with 52 trucks.\n   \\[\n   4347 - (51 \\times 85) = 4347 - 4335 = 12\n   \\]\n   However, since we can't ship more than 4347 boxes, the correct calculation should be:\n   \\[\n   4347 - (51 \\times 85) = 4347 - 4335 = 12\n   \\]\n   But since we are only considering the maximum number of boxes that can be shipped with 52 trucks, the correct calculation should be:\n   \\[\n   4347 - (51 \\times 85) = 4347 - 4335 = 12\n   \\]\n\nTherefore, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 12.\n\n\\[\n\\text{ANSWER: } 52,12\n\\]",
+   "sha256": "a5c91bc41a833f324a1ea15e3b9aa2153eba9dc2f1934e95c9fcac36e354b4ec",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 2761
+  },
+  {
+   "ts": "2027-01-01T19:23:02.850005+00:00",
+   "mode": "burst",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we will follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since the total number of boxes in the warehouse is 4347, and 4420 boxes can be shipped with 52 fully loaded trucks, the number of boxes that remain unshipped is:\n   \\[\n   4420 - 4347 = 73\n   \\]\n\nThus, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 73.\n\n**ANSWER: 52,73**",
+   "sha256": "091cdefd8919d5867b0520f3f9401ea431f2db2a79bead71f72d18ba477c1156",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1447
+  },
+  {
+   "ts": "2027-01-01T19:23:15.611371+00:00",
+   "mode": "serial",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we need to follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since we have 4347 boxes and we can ship 4420 boxes with 52 trucks, the number of boxes that remain unshipped is:\n   \\[\n   4420 - 4347 = 73\n   \\]\n   However, since we can't have more boxes shipped than we have, the correct interpretation is that we need to ship all 4347 boxes and the remaining boxes are actually 0 because we are only considering the number of boxes that can be shipped with the trucks we have.\n\nThus, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 0.\n\n**ANSWER: 52,0**",
+   "sha256": "09f0e756ba66ba69161bc3a49bbf20a66ad9f794f90a2ed5b23d17c14e8af30b",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 2186
+  },
+  {
+   "ts": "2027-01-01T19:23:27.797260+00:00",
+   "mode": "serial",
+   "text": "To determine how many fully loaded trucks are needed and how many boxes remain unshipped, we will follow these steps:\n\n1. **Calculate the total number of boxes in the warehouse:**\n   \\[\n   1284 + 907 + 2156 = 4347\n   \\]\n\n2. **Determine how many fully loaded trucks are needed:**\n   Each truck carries 85 boxes. To find the number of fully loaded trucks, we divide the total number of boxes by the capacity of one truck and round up to the nearest whole number (since we can't have a fraction of a truck).\n   \\[\n   \\frac{4347}{85} \\approx 51.1412\n   \\]\n   Rounding up, we need 52 fully loaded trucks.\n\n3. **Calculate the total number of boxes that can be shipped with 52 fully loaded trucks:**\n   \\[\n   52 \\times 85 = 4420\n   \\]\n\n4. **Determine the number of boxes that remain unshipped:**\n   Since we have 4347 boxes and we can ship 4420 boxes with 52 trucks, the number of boxes that remain unshipped is:\n   \\[\n   4420 - 4347 = 73\n   \\]\n\nThus, the number of fully loaded trucks needed is 52, and the number of boxes that remain unshipped is 73.\n\n**ANSWER: 52,73**",
+   "sha256": "0fdfecc278eb59a6c567ead511a50d7d0fe4553b20d5d91d2800aa25d3fa2e3f",
+   "fingerprint": "Amazon Bedrock",
+   "model_version": "amazon/nova-lite-v1",
+   "latency_ms": 1196
+  }
+ ]
+}

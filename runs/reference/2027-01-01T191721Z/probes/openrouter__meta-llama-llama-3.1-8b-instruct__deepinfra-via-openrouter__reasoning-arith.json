@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "DeepInfra via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "deepinfra"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "reasoning-arith",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 800
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 800,
+   "messages": [
+    {
+     "content": "A warehouse holds 1284, 907, and 2156 boxes across three floors. Each truck carries 85 boxes. How many fully loaded trucks are needed, and how many boxes remain unshipped? Show your reasoning step by step, then end with a final line of the form 'ANSWER: <trucks>,<remaining>'.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "deepinfra"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2027-01-01T19:21:09.227968+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2365
+  },
+  {
+   "ts": "2027-01-01T19:21:09.228227+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2336
+  },
+  {
+   "ts": "2027-01-01T19:21:09.229272+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2406
+  },
+  {
+   "ts": "2027-01-01T19:21:09.230390+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2413
+  },
+  {
+   "ts": "2027-01-01T19:21:09.236273+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2412
+  },
+  {
+   "ts": "2027-01-01T19:21:09.237260+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2390
+  },
+  {
+   "ts": "2027-01-01T19:21:09.239251+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2329
+  },
+  {
+   "ts": "2027-01-01T19:21:09.241336+00:00",
+   "mode": "burst",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2399
+  },
+  {
+   "ts": "2027-01-01T19:21:21.649141+00:00",
+   "mode": "serial",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 2313
+  },
+  {
+   "ts": "2027-01-01T19:21:33.961901+00:00",
+   "mode": "serial",
+   "text": "To find the number of fully loaded trucks needed, we need to divide the total number of boxes by the number of boxes each truck can carry.\n\nFirst, let's add up the total number of boxes across the three floors:\n\n1284 + 907 + 2156 = 4247 boxes\n\nNext, we'll divide the total number of boxes by the number of boxes each truck can carry:\n\n4247 \u00f7 85 = 50\n\nSo, 50 fully loaded trucks are needed.\n\nTo find the number of boxes remaining unshipped, we can multiply the number of trucks by the number of boxes each truck can carry, and then subtract that from the total number of boxes:\n\n50 trucks \u00d7 85 boxes/truck = 4250 boxes\n4247 boxes (total) - 4250 boxes (shipped) = -3 boxes\n\nSince we can't have a negative number of boxes, this means that we actually have 3 boxes remaining unshipped.\n\nANSWER: 50,3",
+   "sha256": "04e8643807bc3151e7777a2b48650cf2d5f5eabedec42de675b723b2238cc386",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 3121
+  }
+ ]
+}

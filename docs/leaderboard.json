@@ -1,9 +1,9 @@
 {
  "feed_version": 1,
- "generated_at": "2027-01-01T10:17:23.055191Z",
- "latest_score_as_of": "2027-01-01T001721Z",
+ "generated_at": "2027-01-01T19:27:52.700665Z",
+ "latest_score_as_of": "2027-01-01T191721Z",
  "methodology": "METHODOLOGY.md v0.2 - green = same bytes for the same request over >= 3 consecutive runs spanning >= 72 h; not a certification",
- "n_runs": 87,
+ "n_runs": 88,
  "parked": [
   {
    "display": "EigenAI (EigenCloud, bit-exact claim)",
@@ -78,7 +78,7 @@
    "reason": "OpenRouter serves this free model only to listed agentic apps (HTTP 403 for any other caller), and its endpoint is not zero-data-retention. Never scored."
   }
  ],
- "run_stamp": "2027-01-01T001721Z",
+ "run_stamp": "2027-01-01T191721Z",
  "tuples": [
   {
    "base_url": null,
@@ -111,35 +111,6 @@
   },
   {
    "base_url": null,
-   "deterministic_runs": 1,
-   "display": "CoreWeave via OpenRouter",
-   "exact_match_rate": 0.75,
-   "green": false,
-   "held_hours": 0.0,
-   "held_since": "",
-   "label": "CoreWeave via OpenRouter",
-   "mean_mode_share": 0.95,
-   "medal": "",
-   "model": "meta-llama/llama-3.1-8b-instruct",
-   "parked_reason": "",
-   "provider": "openrouter",
-   "provider_prefs": {
-    "allow_fallbacks": false,
-    "order": [
-     "coreweave"
-    ]
-   },
-   "rank": 2,
-   "replay_checks": 18,
-   "replay_rate": 1.0,
-   "runs_seen": 7,
-   "score": 93.0,
-   "score_as_of": "2026-11-25T111721Z",
-   "status": "active",
-   "streak": 0
-  },
-  {
-   "base_url": null,
    "deterministic_runs": 8,
    "display": "Groq via OpenRouter",
    "exact_match_rate": 0.75,
@@ -147,7 +118,7 @@
    "held_hours": 0.0,
    "held_since": "",
    "label": "Groq via OpenRouter",
-   "mean_mode_share": 0.9,
+   "mean_mode_share": 0.975,
    "medal": "",
    "model": "meta-llama/llama-3.1-8b-instruct",
    "parked_reason": "",
@@ -158,12 +129,41 @@
      "groq"
     ]
    },
+   "rank": 2,
+   "replay_checks": 66,
+   "replay_rate": 0.8485,
+   "runs_seen": 19,
+   "score": 87.94,
+   "score_as_of": "2027-01-01T191721Z",
+   "status": "active",
+   "streak": 0
+  },
+  {
+   "base_url": null,
+   "deterministic_runs": 0,
+   "display": "DeepInfra via OpenRouter",
+   "exact_match_rate": 1.0,
+   "green": false,
+   "held_hours": 0.0,
+   "held_since": "",
+   "label": "DeepInfra via OpenRouter",
+   "mean_mode_share": 1.0,
+   "medal": "",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "parked_reason": "",
+   "provider": "openrouter",
+   "provider_prefs": {
+    "allow_fallbacks": false,
+    "order": [
+     "deepinfra"
+    ]
+   },
    "rank": 3,
-   "replay_checks": 62,
-   "replay_rate": 0.8548,
-   "runs_seen": 18,
-   "score": 85.19,
-   "score_as_of": "2026-11-30T161736Z",
+   "replay_checks": 30,
+   "replay_rate": 0.5667,
+   "runs_seen": 10,
+   "score": 82.67,
+   "score_as_of": "2027-01-01T191721Z",
    "status": "active",
    "streak": 0
   },
@@ -198,14 +198,14 @@
   },
   {
    "base_url": null,
-   "deterministic_runs": 0,
-   "display": "DeepInfra via OpenRouter",
-   "exact_match_rate": 0.5,
+   "deterministic_runs": 1,
+   "display": "CoreWeave via OpenRouter",
+   "exact_match_rate": 0.25,
    "green": false,
    "held_hours": 0.0,
    "held_since": "",
-   "label": "DeepInfra via OpenRouter",
-   "mean_mode_share": 0.825,
+   "label": "CoreWeave via OpenRouter",
+   "mean_mode_share": 0.625,
    "medal": "",
    "model": "meta-llama/llama-3.1-8b-instruct",
    "parked_reason": "",
@@ -213,15 +213,15 @@
    "provider_prefs": {
     "allow_fallbacks": false,
     "order": [
-     "deepinfra"
+     "coreweave"
     ]
    },
    "rank": 5,
-   "replay_checks": 26,
-   "replay_rate": 0.6154,
-   "runs_seen": 9,
-   "score": 67.62,
-   "score_as_of": "2026-11-25T111721Z",
+   "replay_checks": 22,
+   "replay_rate": 0.8636,
+   "runs_seen": 8,
+   "score": 64.54,
+   "score_as_of": "2027-01-01T191721Z",
    "status": "active",
    "streak": 0
   },
@@ -388,7 +388,7 @@
    "held_hours": 0.0,
    "held_since": "",
    "label": "Azure via OpenRouter",
-   "mean_mode_share": 0.45,
+   "mean_mode_share": 0.475,
    "medal": "",
    "model": "openai/gpt-4o-mini",
    "parked_reason": "",
@@ -400,11 +400,11 @@
     ]
    },
    "rank": 12,
-   "replay_checks": 18,
-   "replay_rate": 0.3333,
-   "runs_seen": 7,
-   "score": 36.33,
-   "score_as_of": "2026-11-25T111721Z",
+   "replay_checks": 22,
+   "replay_rate": 0.3182,
+   "runs_seen": 8,
+   "score": 36.73,
+   "score_as_of": "2027-01-01T191721Z",
    "status": "active",
    "streak": 0
   },
@@ -517,6 +517,35 @@
   {
    "base_url": null,
    "deterministic_runs": 0,
+   "display": "Amazon Bedrock via OpenRouter",
+   "exact_match_rate": 0.25,
+   "green": false,
+   "held_hours": 0.0,
+   "held_since": "",
+   "label": "Amazon Bedrock via OpenRouter",
+   "mean_mode_share": 0.4,
+   "medal": "",
+   "model": "amazon/nova-lite-v1",
+   "parked_reason": "",
+   "provider": "openrouter",
+   "provider_prefs": {
+    "allow_fallbacks": false,
+    "order": [
+     "amazon-bedrock"
+    ]
+   },
+   "rank": 17,
+   "replay_checks": 22,
+   "replay_rate": 0.2727,
+   "runs_seen": 8,
+   "score": 31.91,
+   "score_as_of": "2027-01-01T191721Z",
+   "status": "active",
+   "streak": 0
+  },
+  {
+   "base_url": null,
+   "deterministic_runs": 0,
    "display": "Novita via OpenRouter",
    "exact_match_rate": 0.25,
    "green": false,
@@ -534,41 +563,12 @@
      "novita"
     ]
    },
-   "rank": 17,
+   "rank": 18,
    "replay_checks": 13,
    "replay_rate": 0.2308,
    "runs_seen": 5,
    "score": 30.23,
    "score_as_of": "2026-10-26T101705Z",
-   "status": "active",
-   "streak": 0
-  },
-  {
-   "base_url": null,
-   "deterministic_runs": 0,
-   "display": "Amazon Bedrock via OpenRouter",
-   "exact_match_rate": 0.25,
-   "green": false,
-   "held_hours": 0.0,
-   "held_since": "",
-   "label": "Amazon Bedrock via OpenRouter",
-   "mean_mode_share": 0.35,
-   "medal": "",
-   "model": "amazon/nova-lite-v1",
-   "parked_reason": "",
-   "provider": "openrouter",
-   "provider_prefs": {
-    "allow_fallbacks": false,
-    "order": [
-     "amazon-bedrock"
-    ]
-   },
-   "rank": 18,
-   "replay_checks": 18,
-   "replay_rate": 0.2778,
-   "runs_seen": 7,
-   "score": 30.11,
-   "score_as_of": "2026-11-25T111721Z",
    "status": "active",
    "streak": 0
   },

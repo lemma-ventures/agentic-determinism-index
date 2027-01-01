@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "DeepInfra via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "deepinfra"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "deepinfra"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2027-01-01T19:20:45.251545+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1358
+  },
+  {
+   "ts": "2027-01-01T19:20:45.253313+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1341
+  },
+  {
+   "ts": "2027-01-01T19:20:45.254503+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1848
+  },
+  {
+   "ts": "2027-01-01T19:20:45.254808+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1332
+  },
+  {
+   "ts": "2027-01-01T19:20:45.256063+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1320
+  },
+  {
+   "ts": "2027-01-01T19:20:45.258299+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1334
+  },
+  {
+   "ts": "2027-01-01T19:20:45.263301+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1354
+  },
+  {
+   "ts": "2027-01-01T19:20:45.265479+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1534
+  },
+  {
+   "ts": "2027-01-01T19:20:57.103423+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1125
+  },
+  {
+   "ts": "2027-01-01T19:21:08.228303+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because the order in which numbers are added can affect the result due to rounding errors. For example, (0.1 + 0.2) + 0.3 may not equal 0.1 + (0.2 + 0.3) because the intermediate result 0.3 in the first expression may be rounded to a different value than the intermediate result 0.4 in the second expression. This is because the IEEE 754 floating-point representation uses a binary representation that can lead to small differences in the results of calculations.",
+   "sha256": "401e471568844778a8ea303453337e31a47f607bc3aa9bd76a6880e54f92be10",
+   "fingerprint": "DeepInfra",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 999
+  }
+ ]
+}

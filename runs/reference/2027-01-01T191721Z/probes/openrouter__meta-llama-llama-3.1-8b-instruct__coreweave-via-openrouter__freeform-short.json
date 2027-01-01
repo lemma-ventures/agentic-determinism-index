@@ -1,0 +1,142 @@
+{
+ "target": {
+  "provider": "openrouter",
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "label": "CoreWeave via OpenRouter",
+  "provider_prefs": {
+   "order": [
+    "coreweave"
+   ],
+   "allow_fallbacks": false
+  }
+ },
+ "case": {
+  "id": "freeform-short",
+  "expect": "text",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain in exactly three sentences why floating-point addition is not associative."
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "seed": 42,
+   "max_tokens": 300
+  }
+ },
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "payload": {
+   "max_tokens": 300,
+   "messages": [
+    {
+     "content": "Explain in exactly three sentences why floating-point addition is not associative.",
+     "role": "user"
+    }
+   ],
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "provider": {
+    "allow_fallbacks": false,
+    "order": [
+     "coreweave"
+    ]
+   },
+   "seed": 42,
+   "temperature": 0
+  },
+  "headers": {}
+ },
+ "samples": [
+  {
+   "ts": "2027-01-01T19:24:35.188425+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 940
+  },
+  {
+   "ts": "2027-01-01T19:24:35.188722+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 902
+  },
+  {
+   "ts": "2027-01-01T19:24:35.190317+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 924
+  },
+  {
+   "ts": "2027-01-01T19:24:35.191382+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) because the intermediate result of a + b may be rounded differently than the intermediate result of b + c. This is because floating-point arithmetic is based on binary representations and rounding rules that can lead to non-associative behavior.",
+   "sha256": "68e8bdc93e454fed10151b67a601fdf622e1304e69e05773f9ea4a556afc967d",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 1032
+  },
+  {
+   "ts": "2027-01-01T19:24:35.197303+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 942
+  },
+  {
+   "ts": "2027-01-01T19:24:35.198244+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 931
+  },
+  {
+   "ts": "2027-01-01T19:24:35.200310+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 911
+  },
+  {
+   "ts": "2027-01-01T19:24:35.201154+00:00",
+   "mode": "burst",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 900
+  },
+  {
+   "ts": "2027-01-01T19:24:46.224206+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, which can accumulate and lead to different final results.",
+   "sha256": "fafda30ebd95a0bc9c7c09a29334c80cfb8729c19cefa60d86e5709c2538b257",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 737
+  },
+  {
+   "ts": "2027-01-01T19:24:56.961839+00:00",
+   "mode": "serial",
+   "text": "Floating-point addition is not associative because the order in which we add numbers can affect the result due to rounding errors. For example, (a + b) + c may not equal a + (b + c) if the intermediate results are rounded to the nearest representable value. This is because the rounding process can introduce small differences in the intermediate results, leading to different final results.",
+   "sha256": "81d935adaa5e796f91eb68c532abf0029fc473b361f66d4626b2f7bf22b472ce",
+   "fingerprint": "CoreWeave",
+   "model_version": "meta-llama/llama-3.1-8b-instruct",
+   "latency_ms": 797
+  }
+ ]
+}
