@@ -285,14 +285,14 @@
       "last_score_epoch": 1796056127.825332,
       "last_score_stamp": "2026-11-30T161736Z",
       "last_stack_id": "fp:fp_020e283281|mv:meta-llama/llama-3.1-8b-instruct",
-      "last_ts": "2026-12-19T06:17:04.661330+00:00",
+      "last_ts": "2027-01-01T02:17:51.343555+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1798767039.8689601,
+      "next_due_epoch": 1799322255.3271687,
       "non_exact_streak": 3,
       "provider": "openrouter",
       "score_failures": 2,
-      "stable_streak": 18,
-      "ticks": 384
+      "stable_streak": 19,
+      "ticks": 385
     },
     "openrouter|meta-llama/llama-3.1-8b-instruct|Novita via OpenRouter": {
       "byte_exact": false,
@@ -359,8 +359,8 @@
       "last_fingerprint": "fastcoe",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.3-70b-instruct",
-      "last_score_attempt_epoch": 1798679907.5590756,
-      "last_score_attempt_stamp": "2026-12-31T011705Z",
+      "last_score_attempt_epoch": 1798769954.549041,
+      "last_score_attempt_stamp": "2027-01-01T021751Z",
       "last_score_epoch": 1794899957.0616074,
       "last_score_stamp": "2026-11-17T071731Z",
       "last_stack_id": "fp:fastcoe|mv:meta-llama/llama-3.3-70b-instruct",
@@ -369,7 +369,7 @@
       "next_due_epoch": 1798826231.005705,
       "non_exact_streak": 0,
       "provider": "openrouter",
-      "score_failures": 42,
+      "score_failures": 43,
       "stable_streak": 18,
       "ticks": 18
     },
@@ -467,14 +467,14 @@
       "last_score_epoch": 1797856114.975052,
       "last_score_stamp": "2026-12-21T121731Z",
       "last_stack_id": "fp:fp_877ce865db808499c1c4|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-20T23:17:01.408733+00:00",
+      "last_ts": "2027-01-01T02:17:51.561898+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1798768719.2320065,
+      "next_due_epoch": 1798863251.9636538,
       "non_exact_streak": 0,
       "provider": "openrouter",
       "score_failures": 10,
-      "stable_streak": 14,
-      "ticks": 102
+      "stable_streak": 15,
+      "ticks": 103
     },
     "openrouter|openai/gpt-oss-120b|Crusoe via OpenRouter (gpt-oss-120b, ZDR)": {
       "byte_exact": false,
@@ -601,5 +601,5 @@
       "ticks": 0
     }
   },
-  "updated": "2027-01-01T01:17:50.646582+00:00"
+  "updated": "2027-01-01T02:19:14.549060+00:00"
 }
