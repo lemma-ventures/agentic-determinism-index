@@ -232,24 +232,25 @@
     },
     "openrouter|meta-llama/llama-3.1-8b-instruct|CoreWeave via OpenRouter": {
       "byte_exact": false,
-      "interval_s": 604800,
+      "drifts": 1,
+      "interval_s": 14400,
       "label": "CoreWeave via OpenRouter",
-      "last_fingerprint": "vllm-0.22.1.dev0+g0b3ba88f1.d20260529-25c7fbc0",
+      "last_fingerprint": "CoreWeave",
       "last_mode_share": 1.0,
       "last_model_version": "meta-llama/llama-3.1-8b-instruct",
       "last_score_attempt_epoch": 1798741570.075936,
       "last_score_attempt_stamp": "2026-12-31T181751Z",
       "last_score_epoch": 1795607012.624918,
       "last_score_stamp": "2026-11-25T111721Z",
-      "last_stack_id": "fp:vllm-0.22.1.dev0+g0b3ba88f1.d20260529-25c7fbc0|mv:meta-llama/llama-3.1-8b-instruct",
-      "last_ts": "2026-12-20T00:17:21.264357+00:00",
+      "last_stack_id": "fp:CoreWeave|mv:meta-llama/llama-3.1-8b-instruct",
+      "last_ts": "2027-01-01T10:17:21.307246+00:00",
       "model": "meta-llama/llama-3.1-8b-instruct",
-      "next_due_epoch": 1798796031.1970892,
+      "next_due_epoch": 1798814349.3426344,
       "non_exact_streak": 4,
       "provider": "openrouter",
       "score_failures": 7,
-      "stable_streak": 27,
-      "ticks": 27
+      "stable_streak": 0,
+      "ticks": 28
     },
     "openrouter|meta-llama/llama-3.1-8b-instruct|DeepInfra via OpenRouter": {
       "byte_exact": false,
@@ -601,5 +602,5 @@
       "ticks": 0
     }
   },
-  "updated": "2027-01-01T09:17:18.469338+00:00"
+  "updated": "2027-01-01T10:17:21.307186+00:00"
 }
