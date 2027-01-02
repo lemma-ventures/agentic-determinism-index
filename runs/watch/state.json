@@ -571,8 +571,8 @@
       "last_fingerprint": "default",
       "last_mode_share": 0.2,
       "last_model_version": "openai/gpt-oss-120b",
-      "last_score_attempt_epoch": 1798762855.5520651,
-      "last_score_attempt_stamp": "2027-01-01T001721Z",
+      "last_score_attempt_epoch": 1798852757.1717596,
+      "last_score_attempt_stamp": "2027-01-02T011750Z",
       "last_score_epoch": 1795717294.8185449,
       "last_score_stamp": "2026-11-26T181704Z",
       "last_stack_id": "fp:default|mv:openai/gpt-oss-120b",
@@ -581,7 +581,7 @@
       "next_due_epoch": 1799172082.6250024,
       "non_exact_streak": 3,
       "provider": "openrouter",
-      "score_failures": 6,
+      "score_failures": 7,
       "stable_streak": 18,
       "ticks": 29
     },
@@ -602,5 +602,5 @@
       "ticks": 0
     }
   },
-  "updated": "2027-01-02T00:17:50.854379+00:00"
+  "updated": "2027-01-02T01:19:17.171780+00:00"
 }
