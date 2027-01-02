@@ -122,7 +122,7 @@
     "openai_compatible|openai/gpt-oss-120b|Nebius direct (gpt-oss-120b, vLLM fingerprint)": {
       "byte_exact": false,
       "drifts": 22,
-      "interval_s": 311391.2109375,
+      "interval_s": 467086.81640625,
       "label": "Nebius direct (gpt-oss-120b, vLLM fingerprint)",
       "last_fingerprint": "vllm-v0.22.0-tp4-ca9bdc48",
       "last_mode_share": 0.2,
@@ -132,14 +132,14 @@
       "last_score_epoch": 1798201673.1599998,
       "last_score_stamp": "2026-12-25T121708Z",
       "last_stack_id": "fp:vllm-v0.22.0-tp4-ca9bdc48|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-29T21:17:21.313434+00:00",
+      "last_ts": "2027-01-02T08:17:50.712445+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1798876628.3413007,
+      "next_due_epoch": 1799263461.2247605,
       "non_exact_streak": 5,
       "provider": "openai_compatible",
       "score_failures": 0,
-      "stable_streak": 13,
-      "ticks": 92
+      "stable_streak": 14,
+      "ticks": 93
     },
     "openrouter|amazon/nova-lite-v1|Amazon Bedrock via OpenRouter": {
       "byte_exact": false,
@@ -490,14 +490,14 @@
       "last_score_epoch": 1798762855.5520651,
       "last_score_stamp": "2027-01-01T001721Z",
       "last_stack_id": "fp:Crusoe|mv:openai/gpt-oss-120b",
-      "last_ts": "2026-12-19T09:17:01.265001+00:00",
+      "last_ts": "2027-01-02T08:17:51.327523+00:00",
       "model": "openai/gpt-oss-120b",
-      "next_due_epoch": 1798877750.0927727,
+      "next_due_epoch": 1799598145.3375754,
       "non_exact_streak": 4,
       "provider": "openrouter",
       "score_failures": 0,
-      "stable_streak": 18,
-      "ticks": 67
+      "stable_streak": 19,
+      "ticks": 68
     },
     "openrouter|openai/gpt-oss-120b|Phala TEE via OpenRouter": {
       "drifts": 0,
@@ -602,5 +602,5 @@
       "ticks": 0
     }
   },
-  "updated": "2027-01-02T07:17:51.399672+00:00"
+  "updated": "2027-01-02T08:17:50.712368+00:00"
 }
